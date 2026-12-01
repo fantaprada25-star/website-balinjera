@@ -598,34 +598,80 @@ export const balinjeraCopy = {
           slug: "injera-heart-of-meal",
           title: "מה זה אינג׳רה? הלחם האתיופי מקמח טף",
           excerpt:
-            "אינג׳רה היא הלחם השטוח והחמצמץ של המטבח האתיופי, מקמח טף, שמשמש גם כבסיס להגשה וגם כ״כף״. ממה מכינים אותה, איך אוכלים ואיפה טועמים אינג׳רה טרייה בתל אביב.",
+            "אינג׳רה היא הלחם השטוח והחמצמץ של אתיופיה, מקמח טף שעובר תסיסה. ממה מכינים אותה, איך היא נאפית, איך אוכלים אותה ואיפה טועמים אינג׳רה טרייה בתל אביב.",
           publishedAt: "2026-06-22",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-01",
           relatedSlug: "injera-gluten-free",
           body: [
             {
               heading: "מה זה אינג׳רה?",
               paragraphs: [
-                "אינג׳רה היא אחד הסמלים המוכרים ביותר של המטבח האתיופי, אבל מי שפוגש אותה רק כעוד לחם ליד המנה מפספס את התפקיד האמיתי שלה. היא הבסיס של הארוחה, המשטח שעליו מניחים את התבשילים, הכלי שבעזרתו אוספים כל ביס, וגם הדרך שבה כולם מתחברים לאותו מגש.",
-                "הייחוד של אינג׳רה מתחיל בקמח הטף. הטף הוא דגן קטן, עשיר ומזין, שמלווה את המטבח האתיופי במשך דורות. ממנו נוצרת בלילה עדינה שעוברת תהליך תסיסה טבעי, ולכן לאינג׳רה יש חמיצות קלה, עומק טעם ומרקם אוורירי שמחזיק היטב תבשילים רכים, רטבים ותבלינים.",
+                "אינג׳רה היא הלחם הלאומי של אתיופיה: לחם שטוח, עגול ודק, עם מרקם ספוגי וטעם חמצמץ קל. בעברית כותבים את השם בכמה דרכים - אינג׳רה, אינגרה או אנג׳רה - וכולן מתייחסות לאותו לחם. גם ב-Ynet וגם במעריב משווים אותה ללחוח התימני, השוואה שמרגישה טבעית במיוחד בכרם התימנים, שבו נמצאת באלינג׳רה.",
+                "מי שפוגש אותה רק כעוד לחם ליד המנה מפספס את התפקיד האמיתי שלה. ב-Ynet תיארו אותה כלחם שהוא גם הצלחת, ובמעריב סיפרו איך הסועדים בוצעים ממנה, אוספים איתה מהתוספות ואוכלים. לפי Ynet, ארוחה אתיופית בנויה בדרך כלל משלושה-ארבעה מטבלים שמונחים על האינג׳רה. היא הבסיס של הארוחה, המשטח שעליו מניחים את התבשילים, הכלי שבעזרתו אוספים כל ביס, וגם הדרך שבה כולם מתחברים לאותו מגש.",
+                "סקירה שפורסמה ב-2020 בכתב העת Journal of Ethnic Foods מגדירה את האינג׳רה כמזון בסיס מותסס שמכינים בדרך כלל מקמח טף, ומציינת שכמעט כל האתיופים אוכלים אותה לפחות פעם ביום. הטף הוא דגן קטן, עשיר ומזין, שמלווה את המטבח האתיופי במשך דורות.",
               ],
             },
             {
-              heading: "איך מכינים אינג׳רה טרייה בבאלינג׳רה",
+              heading: "מאיפה מגיעה החמיצות של האינג׳רה",
               paragraphs: [
-                "בבאלינג׳רה אנחנו מכינים אינג׳רה טרייה מקמח טף, ללא גלוטן, מתוך רצון לשמור על התחושה הביתית של אוכל שמתחיל מהבסיס. אינג׳רה טובה לא משתלטת על המנה, אלא מאזנת אותה: היא מרככת חריפות, סופגת תבשילים עשירים ומדגישה את הטעמים של קטניות, ירקות ובשר.",
-                "הדרך שבה אוכלים אינג׳רה משנה גם את הקצב של הארוחה. לא משתמשים בה רק כדי לטעום, אלא כדי להשתתף. קורעים חתיכה ביד, אוספים איתה תבשיל, חוזרים למגש המרכזי וממשיכים את השיחה. כך הארוחה הופכת לפחות רשמית ויותר קרובה, פחות אישית ויותר משותפת.",
+                "החמיצות היא הדבר הראשון שמרגישים בביס, והיא לא מגיעה מתיבול. היא תוצאה של תסיסה: בלילת הטף מותססת בעזרת מחמצת, בדומה ללחם מחמצת. כך מסביר המתכון של אלעזר טמנו באסיף, המרכז לתרבות האוכל בישראל: הטעם החמצמץ המוכר של האינג׳רה מגיע ממחמצת טף. גם ב-Ynet מייחסים את הטעם והריח החמצמצים לתהליך ההחמצה הארוך שעובר הבצק.",
+                "התסיסה אחראית גם על המרקם. לפי ה-Exploratorium, מוזיאון המדע של סן פרנסיסקו, היא שנותנת לאינג׳רה את המרקם האוורירי והמלא בועות, יחד עם חמיצות עדינה. בזכות המרקם הזה האינג׳רה סופגת היטב תבשילים רכים, רטבים ותבלינים.",
+                "גם הטף עצמו מגיע ביותר מסוג אחד. ב-Ynet מסבירים שיש שני סוגי טף, בהיר וחום, ושהאתיופים משתמשים בעיקר בבהיר, שקל יותר לעיכול. באותו מתכון באסיף מופיעות שתי האפשרויות: טף לבן או טף חום.",
               ],
             },
             {
-              heading: "אינג׳רה כסמל של אירוח ואכילה משותפת",
+              heading: "איך מכינים אינג׳רה במסורת האתיופית",
               paragraphs: [
-                "במסורת האתיופית, המגש המשותף הוא לא רק צורת הגשה. הוא מבטא הכנסת אורחים, אמון וקירבה. כשאוכלים מאותו מרכז, כל אחד מרגיש חלק מהשולחן. זו אחת הסיבות שאינג׳רה נשארת לב הארוחה גם כשהיא מוגשת בלב תל אביב, ליד שוק הכרמל וכרם התימנים.",
-                "לכן אצלנו כל שולחן מתחיל באינג׳רה. היא מחברת בין חומר גלם עתיק, טכניקה מסורתית וחוויה פשוטה של אנשים שיושבים יחד. מי שמגיע לבאלינג׳רה בפעם הראשונה מגלה מהר מאוד שאינג׳רה היא לא תוספת. היא הדרך שבה הארוחה מתחילה, נפתחת ונזכרת.",
+                "הבסיס פשוט: קמח טף ומים. מה שדורש סבלנות הוא התסיסה. קודם מכינים מחמצת, ורק אחר כך את הבלילה עצמה, שתוססת עד שהיא מוכנה לאפייה.",
+                "כמה זמן זה לוקח? התשובה משתנה ממטבח למטבח. במתכון של אסיף מטפחים את המחמצת כחמישה ימים, ואת האינג׳רה עצמה מכינים בעוד כיומיים. ב-Ynet הבצק תוסס מחוץ למקרר ארבעה ימים בחורף ויומיים בקיץ. ובכתבה של מעריב, חנה טמנו מעדיפה לתת לבצק לתסוס יומיים בלבד, ולא ארבעה כמו שנהוג, כדי שהאינג׳רה לא תחמיץ מדי ותקבל טעם מעודן יותר.",
+                "את הבלילה יוצקים על מחבת עגולה וגדולה. במעריב מתארים את המגוגו, מחבת חרס או ברזל חשמלית גדולה במיוחד. תוך כדי האפייה נפתחים על פני האינג׳רה חורים קטנים, ולפי ה-Exploratorium הם הסימן שהיא מוכנה, בלי צורך להציץ מתחת.",
+                "לפי הסקירה ב-Journal of Ethnic Foods, שלבי ההכנה, מעיבוד הדגן ועד האפייה, עדיין נעשים ברובם לפי ידע מסורתי. זו מלאכה שנלמדת במטבח, לא מתוך ספר.",
+              ],
+            },
+            {
+              heading: "אינג׳רה בבאלינג׳רה",
+              paragraphs: [
+                "אצלנו האינג׳רה טרייה, ואנחנו מכינים אותה יום יום. היא עשויה מקמח טף, ומי שתוהה מה זה אומר לגבי גלוטן ימצא את הפרטים במאמר על אינג׳רה וגלוטן. כל מגש בבאלינג׳רה מוגש על אינג׳רה, והיא לא משתלטת על המנה אלא מאזנת אותה: מרככת חריפות, סופגת תבשילים עשירים ומדגישה את הטעמים של קטניות, ירקות ובשר.",
+                "בתפריט יש גם מנות שבנויות על האינג׳רה עצמה: פירפיר, אינג׳רה פירפיר, סיגה פירפיר והמנה הירוקה, ולצדן באלינג׳רה שירו, שמוגש על אינג׳רה. על מנות הפירפיר כתבנו בהרחבה במאמר על סיגה וואט וטיבס.",
+                "באלינג׳רה נמצאת בכרם התימנים, ליד שוק הכרמל, וזה המקום לטעום אינג׳רה טרייה כמו שהיא אמורה להיות: במרכז השולחן.",
+              ],
+            },
+            {
+              heading: "לאכול מאותו מגש",
+              paragraphs: [
+                "במסורת האתיופית, המגש המשותף הוא לא רק צורת הגשה. הוא מבטא הכנסת אורחים, אמון וקירבה. אלעזר טמנו מספר באסיף שבתרבות האתיופית נחשב לא מנומס לאכול ממנות אישיות, ושבמסורת כולם אכלו מאותו מגש, מכוסה באינג׳רה גדולה. עם זאת, הוא מוסיף, הזמן והמקום שינו את המסורת הזו, ואפשר להכין היום גם אינג׳רות בגודל אישי. במעריב מתארים את המוסב, המגש העגול והנמוך שעליו מונחת האינג׳רה.",
+                "לפי The Cultural Atlas, כל אחד אוסף מהמגש ביד ימין, והאינג׳רה משמשת ככף. ויש מנהג שקשה לשכוח: הגורשה. המארח או אחד הסועדים מאכיל את האורח ביד, ומגיש לו לפה את הביסים הטעימים ביותר, כאות כבוד. גם סדר ההגשה אומר משהו: מגישים לפי גיל ומעמד, והמבוגרים והאורחים המכובדים מקבלים ראשונים. מי שרוצה ללמוד את הטכניקה צעד אחר צעד ימצא אותה במדריך איך אוכלים אינג׳רה.",
+                "לכן אצלנו כל שולחן מתחיל באינג׳רה. השם באלינג׳רה עצמו פירושו לאכול ביחד, ומי שמגיע אלינו בפעם הראשונה מגלה מהר מאוד שאינג׳רה היא לא תוספת. היא הדרך שבה הארוחה מתחילה, נפתחת ונזכרת.",
               ],
             },
           ],
           relatedLink: { label: "גלו את התפריט המלא", path: "/menu" },
+          sources: [
+            {
+              label: "Ynet: אוכל על - 3 מתכונים מהמטבח האתיופי (2014)",
+              url: "https://www.ynet.co.il/articles/mobile/0,7340,L-4520202,00.html",
+            },
+            {
+              label: "מעריב: מאתיופיה באהבה - הצצה טעימה למטבח האתיופי לרגל חג הסיגד (2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+            {
+              label: "אסיף - המרכז לתרבות האוכל בישראל: האינג׳רה של אלעזר טמנו",
+              url: "https://asif.org/en/recipes/injera-ethiopian-flatbread/",
+            },
+            {
+              label: "Journal of Ethnic Foods: Injera (An Ethnic, Traditional Staple Food of Ethiopia) - A review (2020)",
+              url: "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-020-00069-x",
+            },
+            {
+              label: "Exploratorium: Injera",
+              url: "https://annex.exploratorium.edu/cooking/bread/recipe-injera.html",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette",
+              url: "https://theculturalatlas.org/articles/a8dd883c-565f-45b7-bed2-c9a44f7011ea",
+            },
+          ],
         },
         {
           slug: "eat-together-balinjera",
@@ -728,12 +774,12 @@ export const balinjeraCopy = {
         },
         {
           slug: "ethiopian-dishes-glossary",
-          title: "מה זה דורו וואט וטיבס? מדריך למנות אתיופיות",
+          title: "מילון מנות אתיופיות: וואט, פירפיר, שירו ועוד",
           excerpt:
-            "דורו וואט, סיגה וואט, טיבס, פירפיר ושירו: מה יש בכל מנה אתיופית, מה חריף ומה עדין, ואיך לבחור בביקור הראשון במסעדה אתיופית.",
+            "וואט, טיבס, פירפיר ושירו, וגם אינג׳רה, בירברי ודאבו: מה יש בכל מנה אתיופית, מה חריף ומה עדין, ואיך לבחור בביקור הראשון במסעדה.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
-          relatedSlug: "ethiopian-coffee-buna",
+          modifiedAt: "2026-12-01",
+          relatedSlug: "siga-wat-tibs-ethiopian-stew",
           body: [
             {
               heading: "הבסיס: אינג׳רה, בירברי ודאבו",
@@ -860,36 +906,83 @@ export const balinjeraCopy = {
         },
         {
           slug: "ethiopian-coffee-buna",
-          title: "מה זה בונה? הקפה האתיופי, בכוס או בקנקן",
+          title: "בונה: הקפה האתיופי וטקס הקפה המסורתי",
           excerpt:
-            "בונה פירושו קפה באמהרית, ובאתיופיה הוא הרבה יותר ממשקה. קצת רקע על הקפה האתיופי, ומה מחכה לכם אצלנו: בונה בכוס, קנקן בונה לשולחן ותה תבלינים.",
+            "בונה פירושו קפה באמהרית. על מקור הקפה באתיופיה, על טקס הקפה המסורתי שם, ומה מוגש אצלנו: בונה בכוס, קנקן בונה לשולחן ותה תבלינים.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-01",
           relatedSlug: "how-to-eat-injera",
           body: [
             {
-              heading: "אתיופיה ומקורות הקפה",
+              heading: "מה זה בונה?",
               paragraphs: [
-                "אתיופיה נחשבת למקום שממנו הגיע הקפה במקור, והוא תופס שם מקום שונה מזה שהוא תופס במערב. בונה, שפירושו קפה באמהרית, הוא לא רק משקה אלא הזדמנות חברתית - משהו שעושים יחד, לאט, לא בדרך החוצה.",
-                "התרבות הזו מתחברת ישירות לאופן שבו נאכלת הארוחה האתיופית: גם היא משותפת, גם היא לא ממהרת.",
+                "בונה פירושו קפה באמהרית. אבל באתיופיה הקפה הוא לא רק משקה אלא הזדמנות חברתית - משהו שעושים יחד, לאט, לא בדרך החוצה.",
+                "כפי שמתארת כתבה בטיים אאוט תל אביב, המילה משמשת גם למפגש שסביב הקפה: ישיבה שבה בני המשפחה או הקהילה מכינים ושותים קפה יחד, לפעמים במשך שעות.",
               ],
             },
             {
-              heading: "מה מוגש בבאלינג׳רה",
+              heading: "אתיופיה ומקור הקפה",
               paragraphs: [
-                "בתפריט שלנו יש שתי אפשרויות. בונה קפה מוגש ככוס בודדת, ולצידה יש גם קנקן בונה - הגשה בקנקן, למי שרוצה לשבת עם הקפה לאורך זמן או לחלוק אותו עם עוד אנשים סביב השולחן.",
-                "לצד הקפה יש גם תה תבלינים, ותה תבלינים עם ג׳ינג׳ר - אפשרות טובה למי שמעדיף תה על פני קפה.",
+                "מחקר שמצוטט ב-NPR, בהובלת חוקרת הגנטיקה של הקפה סרדה קרישנן, ממקם את מקור הקפה באתיופיה ובדרום סודן, שם גדלים הזנים המגוונים ביותר. לדבריה, עוד לפני שהקפה התפשט לתימן ומשם לעולם, שתיית קפה הייתה באתיופיה אירוע משותף.",
+                "הגרדיאן מכנה את אזור קאפה לב הקפה של אתיופיה, ומציין שהאזור טוען שהוא מקום הולדתו של פול הערביקה. גם Food Republic כותב שקפה ערביקה הוא צמח מקומי באתיופיה, שעדיין גדל בה בר. טיים אאוט מוסיפה שרבים מאמינים שגם המילה קפה עצמה באה מהשם קאפה.",
+                "ויש גם אגדה: רועה עזים בשם קאלדי ראה שהעזים שלו מתמלאות מרץ אחרי שאכלו מפירות הקפה, וטעם מהם בעצמו. גם טיים אאוט וגם הגרדיאן מספרים את הסיפור הזה כאגדה.",
               ],
             },
             {
-              heading: "מתי כדאי להזמין",
+              heading: "טקס הקפה האתיופי, שלב אחר שלב",
               paragraphs: [
-                "הכי טבעי זה בסוף הארוחה. אחרי מגש משותף, הקפה הוא מה שמאריך את הישיבה עוד קצת - וזה בדיוק התפקיד שלו במסורת האתיופית.",
-                "אם אתם מגיעים בקבוצה, הקנקן הוא הבחירה ההגיונית: הוא מתאים לשיתוף, בדיוק כמו שאר הארוחה.",
+                "טקס הקפה הוא מסורת של הבית האתיופי. לפי טיים אאוט ולפי Cultural Atlas, בדרך כלל מי שמנהלת אותו היא אשת הבית, ו-Cultural Atlas מוסיף שזה תפקיד שנחשב מכובד. בתיאור של NPR קוראים לשכנים ומקטירים קטורת לבונה, וגם Cultural Atlas מתאר קטורת שבוערת ברקע. ב-Food Republic מתואר שולחן שמפזרים עליו עשב טרי, כדי להזכיר את הטבע שבחוץ.",
+                "הפולים מגיעים ירוקים, והקלייה נעשית מול האורחים, כפי ש-Cultural Atlas מתאר: על אש פתוחה, כמו בכתבה של הגרדיאן מקאפה, או על מחבת שטוחה מברזל יצוק, כמו בתיאור של NPR. לפי טיים אאוט מעבירים את הפולים הקלויים בין האורחים, כדי שכולם יריחו את ארומת הקלייה. אחר כך טוחנים את הפולים ביד, במכתש ועלי.",
+                "את הקפה מבשלים בג׳בנה, קנקן חרס עם צוואר ארוך וצר. לפי NPR מרתיחים בה את הקפה הטחון, ולפי הגרדיאן הקפה מוכן כשהוא רותח וכמעט גולש.",
+                "מגישים אותו בכוסות קטנות. Food Republic מתאר הגשה עם סוכר, והגרדיאן כותב שבחלק גדול מאתיופיה שותים אותו מתוק מאוד, אבל באזור קאפה רוב האנשים מעדיפים אותו בלי סוכר. לצד הקפה יש משהו לנשנש: הגרדיאן מזכיר לחם וקולו, גרגרים קלויים, וטיים אאוט מזכירה פופקורן. לפי הגרדיאן כל התהליך נמשך כשעה, ולפי Cultural Atlas לפחות שעה.",
+              ],
+            },
+            {
+              heading: "שלושה סבבים",
+              paragraphs: [
+                "הקפה נמזג שלוש פעמים מאותו קפה טחון, וכל סבב חלש מקודמו. לפי NPR הסבב הראשון כהה וחזק, את השני מדללים במים ומרתיחים שוב, והשלישי כבר קרוב לחליטה.",
+                "לכל סבב יש שם. בטיים אאוט השמות נכתבים ארבול, טונה וברכה, וב-Cultural Atlas הם מופיעים כ-abol, tonna ו-baraka.",
+                "יש גם כללי נימוס. לפי Cultural Atlas, בכל סבב מוזגים קודם למבוגר ביותר, ולא מקובל לקום וללכת אחרי הסבב הראשון. לפי הגרדיאן, לא להציע שלוש כוסות נחשב לא מנומס.",
+                "טיים אאוט מסכמת שהזמנה לטקס היא סימן של ידידות וכבוד, ושמי שמוזמן מתבקש להאט ולא למהר. לפי הכתבה, באתיופיה כמעט חובה לערוך אותו כשמגיעים אורחים, בכל שעה. ובתיאור של NPR, בעל בית קפה בוושינגטון אומר שהקפה הוא לא רק לשתייה: העיקר הוא החלק החברתי, שבו אפשר לדבר על הכול.",
+              ],
+            },
+            {
+              heading: "בונה בבאלינג׳רה",
+              paragraphs: [
+                "חשוב לומר: אצלנו אין טקס קפה. מה שיש הוא הבונה עצמו, בשתי דרכים, כמו בתפריט: כוס בונה - קפה אתיופי, או ג׳בנה - קנקן בונה לשולחן, למי שרוצה לשבת עם הקפה לאורך זמן או לחלוק אותו עם עוד אנשים סביב השולחן.",
+                "לצד הקפה יש גם שי, תה תבלינים, עם ג׳ינג׳ר או בלי - אפשרות טובה למי שמעדיף תה על פני קפה.",
+                "הכי טבעי להזמין בסוף הארוחה. אחרי מגש משותף, הקפה הוא מה שמאריך את הישיבה עוד קצת. גם בכתבה של מעריב על המטבח האתיופי, קפה שחור הוא אחת הדרכים לסיים ארוחה, לצד תה עם דבש או טאג׳, ליקר דבש.",
+                "אם אתם מגיעים בקבוצה, הקנקן הוא הבחירה ההגיונית: הוא מתאים לשיתוף, בדיוק כמו שאר הארוחה. עוד על השולחן המשותף כתבנו ב״איך אוכלים ביחד בבאלינג׳רה״, ואנחנו מחכים לכם בכרם התימנים, ליד שוק הכרמל.",
               ],
             },
           ],
           relatedLink: { label: "לתפריט המלא", path: "/menu" },
+          sources: [
+            {
+              label: "טיים אאוט תל אביב: בונה בונה (2019)",
+              url: "https://timeout.co.il/בונה-בונה/",
+            },
+            {
+              label: "NPR (דרך NHPR): East Africa is responsible for America's favorite morning brew (2022)",
+              url: "https://www.nhpr.org/2022-03-08/east-africa-is-responsible-for-americas-favorite-morning-brew",
+            },
+            {
+              label: "הגרדיאן (דרך Yahoo News): 'It's rude not to offer three cups' (2024)",
+              url: "https://uk.news.yahoo.com/rude-not-offer-three-cups-040010556.html",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette (2025)",
+              url: "https://theculturalatlas.org/articles/a8dd883c-565f-45b7-bed2-c9a44f7011ea",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "מעריב: מאתיופיה באהבה - הצצה טעימה למטבח האתיופי לרגל חג הסיגד (2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+          ],
         },
         {
           slug: "kerem-hateimanim-guide",
@@ -926,18 +1019,18 @@ export const balinjeraCopy = {
         },
         {
           slug: "sigd-ethiopian-jewish-holiday",
-          title: "חג הסיגד 2026 (9 בנובמבר): מה זה ואיך מציינים",
+          title: "חג הסיגד: מה זה, מתי חל ואיך מציינים",
           excerpt:
-            "סיגד הוא החג של יהודי אתיופיה, 50 יום אחרי יום כיפור: צום, תפילה על הר מול ירושלים וארוחה משותפת בסוף. ב-2026 הוא חל ב-9 בנובמבר.",
+            "סיגד הוא החג של יהודי אתיופיה, שחל בכ״ט בחשוון, 50 יום אחרי יום כיפור: צום, תפילה על הר מול ירושלים וארוחה משותפת בסוף.",
           publishedAt: "2026-09-29",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-01",
           relatedSlug: "ethiopian-jewish-beta-israel-food",
           body: [
             {
               heading: "מה זה סיגד?",
               paragraphs: [
                 "סיגד הוא חג של קהילת ביתא ישראל, יהודי אתיופיה, שחל בכ״ט בחשוון - חמישים יום אחרי יום כיפור. השם מגיע מגעז, השפה הליטורגית העתיקה של אתיופיה, ופירושו השתחוויה. במרכז החג עומדים חידוש הברית בין העם לאלוהיו והכמיהה לירושלים, שליוותה את הקהילה לאורך דורות רבים באתיופיה.",
-                "ב-2008 הכירה הכנסת בסיגד כחג לאומי של מדינת ישראל, ומאז מתקיים בירושלים טקס ממלכתי מרכזי. ב-2026 חל הסיגד ביום שני, 9 בנובמבר, והחג מתחיל בערב שלפני כן.",
+                "ב-2008 הכירה הכנסת בסיגד כחג לאומי של מדינת ישראל, ומאז מתקיים בירושלים טקס ממלכתי מרכזי. ב-2026 חל הסיגד ביום שני, 9 בנובמבר, והחג התחיל בערב שלפני כן.",
               ],
             },
             {
@@ -961,9 +1054,9 @@ export const balinjeraCopy = {
           slug: "ethiopian-jewish-beta-israel-food",
           title: "אוכל אתיופי-יהודי: המטבח של ביתא ישראל",
           excerpt:
-            "איך אכלו יהודי אתיופיה: בשר משחיטת הקסים ובעיקר לחג, דאבו ודורו וואט לשבת, ומה השתנה בישראל. מדריך קצר לקראת הסיגד, 9 בנובמבר 2026.",
+            "איך אכלו יהודי אתיופיה: בשר משחיטת הקסים ובעיקר לחג, דאבו ודורו וואט לשבת, ומה השתנה בישראל.",
           publishedAt: "2026-10-27",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-01",
           relatedSlug: "doro-wat-ethiopian-chicken-stew",
           body: [
             {
@@ -998,7 +1091,7 @@ export const balinjeraCopy = {
               heading: "מהמטבח של אמא לכרם התימנים",
               paragraphs: [
                 "פאנטה, ילידת אתיופיה, חזרה למתכונים של אמה והקימה את באלינג׳רה: מטבח אתיופי-יהודי כשר בכרם התימנים, ליד שוק הכרמל. הכשרות היא של רבנות תל אביב, והמסעדה פועלת כמסעדה בשרית, בלי מוצרי חלב במקום.",
-                "בתפריט תמצאו את המנות שהוזכרו כאן: דורו וואט, דאבו (לחם אתיופי מתובל) ואינג׳רה טרייה מקמח טף, לצד מגשים טבעוניים ובשריים. והסיגד, שחל השנה ב-9 בנובמבר, הוא תזכורת טובה לרעיון שמאחורי השם שלנו: לפתוח את השולחן ולאכול ביחד.",
+                "בתפריט תמצאו את המנות שהוזכרו כאן: דורו וואט, דאבו (לחם אתיופי מתובל) ואינג׳רה טרייה מקמח טף, לצד מגשים טבעוניים ובשריים. והסיגד הוא תזכורת טובה לרעיון שמאחורי השם שלנו: לפתוח את השולחן ולאכול ביחד.",
               ],
             },
           ],
@@ -1092,6 +1185,81 @@ export const balinjeraCopy = {
             {
               label: "Moment Magazine: Talk of the Table - Ethiopian Food (2015)",
               url: "https://momentmag.com/talk-of-the-table-ethiopian-food/",
+            },
+          ],
+        },
+        {
+          slug: "siga-wat-tibs-ethiopian-stew",
+          title: "סיגה וואט וטיבס אתיופי: תבשיל בקר מול בשר מוקפץ",
+          excerpt:
+            "סיגה וואט הוא תבשיל בקר אתיופי שמתבשל לאט, טיבס הוא בשר מוקפץ במחבת. מה ההבדל, מה חריף, מה זה סיגה פירפיר ומה מזמינים בבאלינג׳רה.",
+          publishedAt: "2026-12-01",
+          modifiedAt: "2026-12-01",
+          relatedSlug: "ethiopian-coffee-buna",
+          body: [
+            {
+              heading: "סיגה וואט: תבשיל הבקר האתיופי",
+              paragraphs: [
+                "השם כבר מסגיר את המנה. לפי העיתון הקנייתי Eastleigh Voice, שמאיית את השם Sega Wat, פירוש השם באמהרית הוא פשוט תבשיל בשר, והוא מנה קבועה בבתים באתיופיה. בעוד שבדורו וואט, שעליו כתבנו פוסט נפרד, הבשר הוא עוף, בסיגה וואט הוא בקר.",
+                "וואט הוא שם המשפחה של התבשילים האלה. SBS Food, אתר האוכל של השידור הציבורי האוסטרלי, מתאר את הוואט כמנה הלאומית של אתיופיה: תבשיל חריף שמכינים מבקר, עוף, כבש או עז. מה שמגדיר כל וואט הוא הבירברי, משחה אדומה וחריפה של עשבי תיבול ותבלינים, שלפי SBS יש בה תמיד פלפל אדום חריף (קאיין) וחילבה.",
+                "בגרסה הביתית למתכון המסורתי שמביא Eastleigh Voice מתחילים מהבצל: מבשלים אותו בלי שומן עד שהוא מתרכך, מקבל מעט צבע ומשחרר את הנוזלים. אחר כך מוסיפים ניטר קיבה, חמאה מתובלת, ואחריה שום, ג׳ינג׳ר ובירברי. הבשר נכנס לסיר וסופג את התבלינים, ואז מוסיפים מים, מכסים ומבשלים על אש נמוכה 45 דקות עד שעה. ככל שהתבשיל מתבשל יותר זמן, כותב העיתון, הבשר נעשה רך וטעים יותר.",
+                "באתיופיה סיגה וואט מלווה גם את הרגעים הגדולים. לפי Eastleigh Voice מכינים אותו למפגשים משפחתיים, לחגים כמו מסקל וטימקט, לחתונות ולאירועים קהילתיים, ומגישים אותו עם אינג׳רה. מדריך Rough Guides לאתיופיה מבחין בין שני סוגים כלליים של וואט (שם הוא נכתב wot): קיי וואט, התבשיל האדום והחריף עם בירברי, ואליצ׳ה וואט, הצהוב והעדין יותר, בלי בירברי.",
+              ],
+            },
+            {
+              heading: "טיבס: בשר מוקפץ במחבת",
+              paragraphs: [
+                "טיבס הוא מנה של אש גבוהה וזמן קצר. מגזין האוכל Food Republic מתאר טיבס כפרוסות קטנות או קוביות של בשר, בקר או כבש, שמוקפצות במהירות בחמאה עם בצל ושום. במדריך של Rough Guides מופיע סיגה טיבס, בשר מטוגן עם פלפלים, ברשימת המנות הפופולריות במדינה.",
+                "העיתון The National מאבו דאבי, בכתבה על מנות לראש השנה האתיופי, מתאר טיבס שמגיע לשולחן רוחש בתוך כלי חרס: בשר מוקפץ עם פרוסות גסות של בצל ופלפלים. לפי הכתבה, את המנה הזו שומעים ומריחים עוד לפני שהיא מגיעה. כמות התבלינים והירקות משתנה מבית לבית וממסעדה למסעדה, אבל הבשר צריך להיות הכוכב.",
+                "לטיבס יש גם תפקיד חברתי. לפי Food Republic, במסורת האתיופית זו מנה של חגיגה, שמגישים לכבוד אירוע מיוחד או אורח מיוחד.",
+              ],
+            },
+            {
+              heading: "תבשיל או מוקפץ: מה מבדיל בין סיגה וואט לטיבס",
+              paragraphs: [
+                "ההבדל הראשון הוא הזמן. בסיגה וואט הבשר מתבשל בסיר מכוסה, ברוטב של בצל ובירברי, עד שהוא מתרכך. בטיבס חתיכות בשר קטנות פוגשות מחבת חמה לזמן קצר, יחד עם בצל ופלפלים.",
+                "גם ההגשה שונה. תבשיל כמו סיגה וואט נערם על האינג׳רה, כפי ש-SBS מתאר, כך שהלחם סופג את הרוטב. הטיבס, לפי The National, מגיע לשולחן כשהוא עוד רוחש בכלי החרס.",
+                "וגם ההזדמנות שונה: לפי Eastleigh Voice סיגה וואט הוא תבשיל של התכנסות משפחתית ושל חג, ולפי Food Republic טיבס היא מנה שמגישים לכבוד אורח מיוחד. ומה עם החריפות אצלנו? את הסיגה וואט אפשר להזמין חריף או לא חריף, והטיבס מוקפץ עם פלפל חריף.",
+              ],
+            },
+            {
+              heading: "פירפיר: ארוחה מאינג׳רה קרועה",
+              paragraphs: [
+                "פירפיר, שנקרא גם פיטפיט, הוא אינג׳רה שנקרעה לחתיכות ומעורבבת עם רטבים או תבשילים, כך מתאר אותו Food Republic. לפי Rough Guides, אינג׳רה פירפיר, חתיכות אינג׳רה קרועות שספוגות בקיי וואט, היא ארוחת בוקר מקובלת באתיופיה.",
+                "בתפריט של באלינג׳רה יש שלוש מנות פירפיר. פירפיר: חתיכות אינג׳רה מוקפצות עם בצל ובירברי, תיבול אתיופי חריף. סיגה פירפיר: חתיכות אינג׳רה עם חתיכות בשר ברוטב אדום, עם שלוש תוספות טבעוניות. ואינג׳רה פירפיר, שאצלנו היא סלט עם חתיכות קטנות של אינג׳רה.",
+                "את שאר המנות, משירו ועד דורו וואט, ריכזנו במילון המנות האתיופיות כאן בבלוג.",
+              ],
+            },
+            {
+              heading: "סיגה וואט וטיבס בבאלינג׳רה",
+              paragraphs: [
+                "בתפריט שלנו הסיגה וואט הוא תבשיל בשר בקר עם בצל, שום ותיבול אתיופי, חריף או לא חריף, עם שתי תוספות טבעוניות. באותו חלק של התפריט נמצא הדורו וואט, תבשיל עוף עם ביצה, בצל, שום ותיבול חריף.",
+                "הטיבס מגיע במנה ליחיד או במנה זוגית: קוביות בשר מוקפצות במחבת עם פלפל חריף ובצל, עם שתי תוספות צמחוניות וסלט קטן. מנות בשר מופיעות גם במגשים המשותפים, למשל בבאלינג׳רה זוגית בשרית, שבה בוחרים שני סוגי בשר.",
+                "המנות שלנו בנויות סביב אינג׳רה טרייה מקמח טף, במטבח כשר בכרם התימנים: כשרות רבנות תל אביב (כשרות רגילה), מסעדה בשרית ללא מוצרי חלב במקום. ואחרי תבשיל חריף, כוס בונה, הקפה האתיופי, היא דרך טובה לסיים את הארוחה.",
+              ],
+            },
+          ],
+          relatedLink: { label: "לתפריט המלא", path: "/menu" },
+          sources: [
+            {
+              label: "Eastleigh Voice: איך מכינים סגה וואט, תבשיל הבקר האתיופי (2025)",
+              url: "https://eastleighvoice.co.ke/food/244121/how-to-make-ethiopias-iconic-beef-stew-sega-wat-at-home",
+            },
+            {
+              label: "SBS Food: About Ethiopian food (2021)",
+              url: "https://www.sbs.com.au/food/article/about-ethiopian-food/r3yc1w9cf",
+            },
+            {
+              label: "The National: Eight must-try dishes for Ethiopian New Year in the UAE (2022)",
+              url: "https://www.thenationalnews.com/lifestyle/food/2022/09/08/eight-must-try-dishes-for-ethiopian-new-year-in-the-uae",
+            },
+            {
+              label: "Rough Guides: אוכל ושתייה באתיופיה",
+              url: "https://www.roughguides.com/destinations/africa/ethiopia/eating-and-drinking",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
             },
           ],
         },
@@ -1582,34 +1750,80 @@ export const balinjeraCopy = {
           slug: "injera-heart-of-meal",
           title: "What is injera? Ethiopia's teff flatbread",
           excerpt:
-            "The tangy teff flatbread at the heart of every Ethiopian meal: base, utensil and bread in one. What injera is, how it's made and where to try it in Tel Aviv.",
+            "Injera is Ethiopia's tangy teff flatbread: plate, utensil and bread. How it is fermented and baked, how it is eaten, and where to try it in Tel Aviv.",
           publishedAt: "2026-06-22",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-01",
           relatedSlug: "injera-gluten-free",
           body: [
             {
               heading: "What is injera?",
               paragraphs: [
-                "Injera is one of the most recognizable symbols of Ethiopian cooking, but anyone who meets it only as bread on the side misses its real role. It is the base of the meal, the surface that holds the stews, the tool used to gather every bite and the reason everyone connects to the same platter.",
-                "Its character begins with teff flour. Teff is a small, nourishing grain that has shaped Ethiopian kitchens for generations. It becomes a delicate batter that naturally ferments, giving injera its gentle tang, layered flavor and airy texture that can hold soft stews, sauces and spices.",
+                "Injera is Ethiopia's national bread: a flat, round, thin bread with a spongy texture and a gentle sour taste. In Hebrew the name is spelled several ways, but it is always the same bread. Both Ynet and Maariv compare it to Yemeni lahoach, a comparison that feels especially natural in Kerem HaTeimanim, the Yemenite Quarter, where Balinjera stands.",
+                "Anyone who meets it only as bread on the side misses its real role. Ynet described it as the bread that is also the plate, and Maariv told how diners tear off pieces, gather the side dishes with them and eat. According to Ynet, an Ethiopian meal is usually built from three or four dips resting on the injera. It is the base of the meal, the surface that holds the stews, the tool used to gather every bite and the reason everyone connects to the same platter.",
+                "A 2020 review in the Journal of Ethnic Foods defines injera as a fermented staple usually made from teff flour, and notes that almost all Ethiopians eat it at least once a day. Teff is a small, nourishing grain that has shaped Ethiopian kitchens for generations.",
               ],
             },
             {
-              heading: "How we make fresh injera at Balinjera",
+              heading: "Where injera's sour taste comes from",
               paragraphs: [
-                "At Balinjera we prepare fresh injera from teff flour, naturally gluten free, because we want the meal to begin from the same home-style foundation. Good injera does not compete with the food. It balances heat, absorbs rich stews and brings out the flavor of legumes, vegetables and meat.",
-                "The way people eat injera also changes the pace of the meal. You do not only taste with it. You take part. You tear a piece by hand, gather a stew, return to the shared platter and keep the conversation moving. The meal becomes less formal and more intimate, less individual and more collective.",
+                "The tang is the first thing you notice in a bite, and it does not come from seasoning. It comes from fermentation: the teff batter is fermented with a starter, much like sourdough bread. As Elazar Tamano's recipe on Asif, the Culinary Institute of Israel, explains, injera's familiar tang comes from a teff sourdough starter. Ynet likewise puts the sour taste and smell down to the long fermentation the dough goes through.",
+                "Fermentation also shapes the texture. According to the Exploratorium, San Francisco's science museum, it gives injera its airy, bubbly texture along with a mild sourness. That texture is what lets injera soak up soft stews, sauces and spices so well.",
+                "Teff itself comes in more than one kind. Ynet explains that there are two types of teff, light and brown, and that Ethiopians mostly use the light one, which is easier to digest. The same Asif recipe offers both options: white or brown teff.",
               ],
             },
             {
-              heading: "Injera as a symbol of hospitality and shared eating",
+              heading: "How injera is traditionally made",
               paragraphs: [
-                "In Ethiopian tradition, the shared platter is more than a serving style. It expresses hospitality, trust and closeness. When everyone eats from the same center, everyone feels part of the table. That is why injera remains the heart of the meal even when it is served in Tel Aviv, near Carmel Market and Kerem HaTeimanim.",
-                "For us, every table starts with injera. It connects an ancient ingredient, a traditional technique and the simple experience of people sitting together. First-time guests quickly discover that injera is not a side dish. It is how the meal begins, opens up and stays in memory.",
+                "The base is simple: teff flour and water. What takes patience is the fermentation. First a starter is made, and only then the batter itself, which ferments until it is ready to bake.",
+                "How long does it take? The answer changes from kitchen to kitchen. In Asif's recipe the starter is tended for about five days, and the injera itself takes about two more. In Ynet's recipe the dough ferments outside the fridge for four days in winter and two in summer. And in Maariv's piece, Hana Tamano prefers to let the dough ferment for only two days rather than the usual four, so the injera does not turn too sour and gets a more delicate taste.",
+                "The batter is poured onto a large round griddle. Maariv describes the mogogo, an extra-large electric griddle of clay or iron. As it cooks, small holes open on the surface of the injera, and according to the Exploratorium they are the sign that it is ready, with no need to peek underneath.",
+                "According to the Journal of Ethnic Foods review, the steps of preparation, from processing the grain to baking, are still largely done with traditional know-how. It is a craft learned in the kitchen, not from a book.",
+              ],
+            },
+            {
+              heading: "Injera at Balinjera",
+              paragraphs: [
+                "Our injera is fresh, and we make it every day. It is made from teff flour; anyone wondering what that means for gluten will find the details in our post on injera and gluten. Every platter at Balinjera is served on injera, and it does not take over the dish but balances it: it softens heat, absorbs rich stews and brings out the flavor of legumes, vegetables and meat.",
+                "Some dishes on the menu are built on the injera itself: firfir, injera firfir, siga firfir and the green dish, and alongside them Balinjera shiro, which is served on injera. We cover the firfir dishes in more detail in our post on siga wat and tibs.",
+                "Balinjera is in Kerem HaTeimanim, next to Carmel Market, and it is the place to taste fresh injera the way it is meant to be: at the center of the table.",
+              ],
+            },
+            {
+              heading: "Eating from one platter",
+              paragraphs: [
+                "In Ethiopian tradition, the shared platter is more than a serving style. It expresses hospitality, trust and closeness. Elazar Tamano notes on Asif that in Ethiopian culture it is considered rude to eat individually portioned dishes, and that traditionally everyone ate from the same tray, covered by a large injera. Still, he adds, time and place have changed this tradition, and individual-sized injeras are welcome today. Maariv describes the mesob, the low round tray the injera is laid on.",
+                "According to The Cultural Atlas, everyone serves themselves from the platter with the right hand, using injera as a scoop. And there is a custom that is hard to forget: gursha. The host or another diner hand-feeds the guest, placing the tastiest bites in their mouth, as a sign of respect. The order of serving says something too: people are served by age or status, with the eldest and most esteemed guests first. Anyone who wants to learn the technique step by step will find it in our guide on how to eat injera.",
+                "That is why, for us, every table starts with injera. The name Balinjera itself means eating together, and first-time guests quickly discover that injera is not a side dish. It is how the meal begins, opens up and stays in memory.",
               ],
             },
           ],
           relatedLink: { label: "Explore the full menu", path: "/menu" },
+          sources: [
+            {
+              label: "Ynet: Food - 3 recipes from the Ethiopian kitchen (Hebrew, 2014)",
+              url: "https://www.ynet.co.il/articles/mobile/0,7340,L-4520202,00.html",
+            },
+            {
+              label: "Maariv: From Ethiopia with love, a taste of Ethiopian cooking for Sigd (Hebrew, 2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+            {
+              label: "ASIF - Culinary Institute of Israel: Elazar Tamano's injera",
+              url: "https://asif.org/en/recipes/injera-ethiopian-flatbread/",
+            },
+            {
+              label: "Journal of Ethnic Foods: Injera (An Ethnic, Traditional Staple Food of Ethiopia) - A review (2020)",
+              url: "https://journalofethnicfoods.biomedcentral.com/articles/10.1186/s42779-020-00069-x",
+            },
+            {
+              label: "Exploratorium: Injera",
+              url: "https://annex.exploratorium.edu/cooking/bread/recipe-injera.html",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette",
+              url: "https://theculturalatlas.org/articles/a8dd883c-565f-45b7-bed2-c9a44f7011ea",
+            },
+          ],
         },
         {
           slug: "eat-together-balinjera",
@@ -1712,12 +1926,12 @@ export const balinjeraCopy = {
         },
         {
           slug: "ethiopian-dishes-glossary",
-          title: "What are doro wat and tibs? A dish guide",
+          title: "Ethiopian dishes glossary: wat, firfir, shiro",
           excerpt:
-            "Doro wat, siga wat, tibs, firfir and shiro: what's in each dish, which ones are spicy and how to order on your first visit to an Ethiopian restaurant.",
+            "Wat, tibs, firfir and shiro, plus injera, berbere and dabo: what's in each Ethiopian dish, which ones are spicy and how to order on a first visit.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
-          relatedSlug: "ethiopian-coffee-buna",
+          modifiedAt: "2026-12-01",
+          relatedSlug: "siga-wat-tibs-ethiopian-stew",
           body: [
             {
               heading: "The basics: injera, berbere and dabo",
@@ -1844,36 +2058,83 @@ export const balinjeraCopy = {
         },
         {
           slug: "ethiopian-coffee-buna",
-          title: "What is buna? Ethiopian coffee, explained",
+          title: "Buna: Ethiopian coffee and the coffee ceremony",
           excerpt:
-            "Buna means coffee in Amharic, and in Ethiopia it is a social occasion, not a quick drink. Some background, and how we serve it: by the cup or in a pot.",
+            "Buna means coffee in Amharic. Where coffee comes from, Ethiopia's traditional coffee ceremony, and how we serve buna: by the cup or in a pot.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-01",
           relatedSlug: "how-to-eat-injera",
           body: [
             {
+              heading: "What does buna mean?",
+              paragraphs: [
+                "Buna means coffee in Amharic. But in Ethiopia coffee is not only a drink but a social occasion - something done together, slowly, not on the way out.",
+                "As a Time Out Tel Aviv article describes, the word is also used for the gathering around the coffee: a sitting where family or community members make and drink coffee together, sometimes for hours.",
+              ],
+            },
+            {
               heading: "Ethiopia and the origins of coffee",
               paragraphs: [
-                "Ethiopia is widely considered the place coffee originally came from, and it holds a different place there than it does in the West. Buna, which means coffee in Amharic, is not only a drink but a social occasion - something done together, slowly, not on the way out.",
-                "That culture connects directly to the way an Ethiopian meal is eaten: shared, and in no hurry.",
+                "Research cited by NPR, led by coffee geneticist Sarada Krishnan, places the origin of coffee in Ethiopia and South Sudan, where the most diverse varieties grow. In her words, before coffee spread to Yemen and around the world, drinking it in Ethiopia was a communal event.",
+                "The Guardian calls the Kafa region Ethiopia's coffee heartland, and notes that the region claims to be the birthplace of the Arabica bean. Food Republic also writes that Arabica coffee is native to Ethiopia and still grows wild there. Time Out adds that many believe the word coffee itself comes from the name Kafa.",
+                "There is a legend too: a goat herder named Kaldi saw his goats grow lively after eating coffee berries, and tried them himself. Time Out and The Guardian both tell the story as a legend.",
               ],
             },
             {
-              heading: "What we serve at Balinjera",
+              heading: "The Ethiopian coffee ceremony, step by step",
               paragraphs: [
-                "There are two options on our menu. Buna coffee is served as a single cup, and alongside it there is a buna pot - served in a pot, for anyone who wants to sit with the coffee for a while or share it with others around the table.",
-                "Alongside the coffee there is also spiced tea, and spiced tea with ginger - a good option for anyone who prefers tea to coffee.",
+                "The coffee ceremony is a tradition of the Ethiopian home. According to Time Out and The Cultural Atlas, it is usually led by the woman of the house, and the Cultural Atlas adds that the role is considered prestigious. In NPR's account, the neighbors are called in and frankincense is burned, and the Cultural Atlas also describes incense burning in the background. Food Republic describes a table scattered with fresh grass, to evoke the outdoors.",
+                "The beans start out green, and they are roasted in front of the guests, as the Cultural Atlas describes: over an open fire, as in The Guardian's report from Kafa, or on a flat cast-iron griddle, as in NPR's account. According to Time Out, the roasted beans are passed around so everyone can smell the roast. Then the beans are ground by hand, with a mortar and pestle.",
+                "The coffee is brewed in a jebena, a clay pot with a long, narrow neck. According to NPR the grounds are boiled in it, and according to The Guardian the coffee is ready when it boils and almost overflows.",
+                "It is served in small cups. Food Republic describes it served with sugar, and The Guardian writes that across much of Ethiopia it is drunk heavily sweetened, though in Kafa most people prefer it unsweetened. There is something to snack on alongside: The Guardian mentions bread and kolo, roasted grains, and Time Out mentions popcorn. According to The Guardian the whole process lasts about an hour, and according to the Cultural Atlas at least an hour.",
               ],
             },
             {
-              heading: "When to order it",
+              heading: "Three rounds",
               paragraphs: [
-                "The most natural moment is at the end of the meal. After a shared platter, coffee is what stretches the sitting out a little longer - which is exactly its role in the Ethiopian tradition.",
-                "If you are coming as a group, the pot is the logical choice: it is made for sharing, just like the rest of the meal.",
+                "The coffee is poured three times from the same grounds, and each round is weaker than the last. According to NPR the first is dark and strong, the second is diluted with water and boiled again, and the third is closer to an infusion.",
+                "Each round has a name. In Time Out the names are spelled arbol, tona and bereka, and in the Cultural Atlas they appear as abol, tonna and baraka.",
+                "There is etiquette too. According to the Cultural Atlas, each round is poured for the eldest person first, and it is inappropriate to leave after the first round. According to The Guardian, it is considered rude not to offer three cups.",
+                "Time Out sums it up: an invitation to the ceremony is a sign of friendship and respect, and guests are asked to slow down and take their time. According to the article, in Ethiopia hosting it is almost obligatory when guests arrive, at any hour. And in NPR's account, the owner of a coffeehouse in Washington says coffee is not only for drinking: the main part is the social side, where anything can be discussed.",
+              ],
+            },
+            {
+              heading: "Buna at Balinjera",
+              paragraphs: [
+                "To be clear: we do not hold a coffee ceremony. What we have is the buna itself, in two ways, as on the menu: a buna cup - Ethiopian coffee, or a jebena - a pot of buna for the table, for anyone who wants to sit with the coffee for a while or share it with others around the table.",
+                "Alongside the coffee there is also shai, spiced tea, with or without ginger - a good option for anyone who prefers tea to coffee.",
+                "The most natural moment to order is at the end of the meal. After a shared platter, coffee is what stretches the sitting out a little longer. In a Maariv article on Ethiopian cooking, too, black coffee is one of the ways a meal ends, alongside tea with honey or tej, a honey liquor.",
+                "If you are coming as a group, the pot is the logical choice: it is made for sharing, just like the rest of the meal. We wrote more about the shared table in \"How people eat together at Balinjera\", and you will find us in Kerem HaTeimanim, near Carmel Market.",
               ],
             },
           ],
           relatedLink: { label: "See the full menu", path: "/menu" },
+          sources: [
+            {
+              label: "Time Out Tel Aviv: Buna buna (Hebrew, 2019)",
+              url: "https://timeout.co.il/בונה-בונה/",
+            },
+            {
+              label: "NPR (via NHPR): East Africa is responsible for America's favorite morning brew (2022)",
+              url: "https://www.nhpr.org/2022-03-08/east-africa-is-responsible-for-americas-favorite-morning-brew",
+            },
+            {
+              label: "The Guardian (via Yahoo News): 'It's rude not to offer three cups' (2024)",
+              url: "https://uk.news.yahoo.com/rude-not-offer-three-cups-040010556.html",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette (2025)",
+              url: "https://theculturalatlas.org/articles/a8dd883c-565f-45b7-bed2-c9a44f7011ea",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "Maariv: From Ethiopia with love, a taste of Ethiopian cooking for Sigd (Hebrew, 2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+          ],
         },
         {
           slug: "kerem-hateimanim-guide",
@@ -1910,18 +2171,18 @@ export const balinjeraCopy = {
         },
         {
           slug: "sigd-ethiopian-jewish-holiday",
-          title: "Sigd 2026 (Nov 9): the Ethiopian Jewish holiday",
+          title: "Sigd: the Ethiopian Jewish holiday and its date",
           excerpt:
-            "Sigd, the Ethiopian Jewish holiday 50 days after Yom Kippur: a fast, prayers on a mountaintop facing Jerusalem and a shared meal. In 2026: November 9.",
+            "Sigd, the Ethiopian Jewish holiday on the 29th of Cheshvan, 50 days after Yom Kippur: a fast, prayers on a mountaintop facing Jerusalem and a shared meal.",
           publishedAt: "2026-09-29",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-01",
           relatedSlug: "ethiopian-jewish-beta-israel-food",
           body: [
             {
               heading: "What is Sigd?",
               paragraphs: [
                 "Sigd is a holiday of the Beta Israel community, the Jews of Ethiopia. It falls on the 29th of Cheshvan, fifty days after Yom Kippur. The name comes from Ge'ez, the ancient liturgical language of Ethiopia, and means prostration. At its heart are the renewal of the covenant between the people and God, and the longing for Jerusalem that accompanied the community through many generations in Ethiopia.",
-                "In 2008 the Knesset recognized Sigd as a national holiday of the State of Israel, and a central state ceremony has been held in Jerusalem ever since. In 2026 Sigd falls on Monday, November 9, and the holiday begins the evening before.",
+                "In 2008 the Knesset recognized Sigd as a national holiday of the State of Israel, and a central state ceremony has been held in Jerusalem ever since. In 2026 Sigd fell on Monday, November 9, and the holiday began the evening before.",
               ],
             },
             {
@@ -1945,9 +2206,9 @@ export const balinjeraCopy = {
           slug: "ethiopian-jewish-beta-israel-food",
           title: "Ethiopian Jewish food: the Beta Israel kitchen",
           excerpt:
-            "How Ethiopia's Jews ate: meat from the kessim's slaughter, mostly for feasts; dabo and doro wat for Shabbat; and what changed in Israel. Ahead of Sigd, Nov 9.",
+            "How Ethiopia's Jews ate: meat from the kessim's slaughter, mostly for feasts; dabo and doro wat for Shabbat; and what changed in Israel.",
           publishedAt: "2026-10-27",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-01",
           relatedSlug: "doro-wat-ethiopian-chicken-stew",
           body: [
             {
@@ -1982,7 +2243,7 @@ export const balinjeraCopy = {
               heading: "From a mother's kitchen to Kerem HaTeimanim",
               paragraphs: [
                 "Fanta, born in Ethiopia, went back to her mother's recipes and opened Balinjera: a kosher Ethiopian-Jewish kitchen in Kerem HaTeimanim, next to Carmel Market. It is certified kosher by the Rabanut Tel Aviv and runs as a meat restaurant, with no dairy products on the premises.",
-                "On the menu you will find the dishes mentioned here: doro wat, dabo (a spiced Ethiopian bread) and fresh teff injera, alongside vegan and meat platters. And Sigd, which falls on November 9 this year, is a good reminder of the idea behind our name: open the table and eat together.",
+                "On the menu you will find the dishes mentioned here: doro wat, dabo (a spiced Ethiopian bread) and fresh teff injera, alongside vegan and meat platters. And Sigd is a good reminder of the idea behind our name: open the table and eat together.",
               ],
             },
           ],
@@ -2076,6 +2337,81 @@ export const balinjeraCopy = {
             {
               label: "Moment Magazine: Talk of the Table - Ethiopian Food (2015)",
               url: "https://momentmag.com/talk-of-the-table-ethiopian-food/",
+            },
+          ],
+        },
+        {
+          slug: "siga-wat-tibs-ethiopian-stew",
+          title: "Siga wat vs tibs: Ethiopian stew or stir-fry",
+          excerpt:
+            "Siga wat is a slow-cooked Ethiopian beef stew; tibs is meat stir-fried in a pan. The difference, which is spicy, what siga firfir is, and what to order.",
+          publishedAt: "2026-12-01",
+          modifiedAt: "2026-12-01",
+          relatedSlug: "ethiopian-coffee-buna",
+          body: [
+            {
+              heading: "Siga wat, the Ethiopian beef stew",
+              paragraphs: [
+                "The name gives the dish away. According to the Kenyan newspaper Eastleigh Voice, which spells it Sega Wat, it simply means meat stew in Amharic, and it is a staple in Ethiopian homes. Where doro wat, which has its own post on this blog, is made with chicken, siga wat is made with beef.",
+                "Wat is the family name for these stews. SBS Food, the food site of Australia's public broadcaster, describes wat as Ethiopia's national dish: a spicy stew made with beef, chicken, lamb or goat. What defines every wat is berbere, a hot red paste of herbs and spices that, according to SBS, always contains hot red (cayenne) pepper and fenugreek.",
+                "In the home version of the traditional recipe Eastleigh Voice gives, it all starts with the onion: cooked dry until it softens, colors slightly and releases its moisture. Then comes niter kibbeh, a spiced butter, followed by garlic, ginger and berbere. The meat goes into the pot and soaks up the spices, then water is added, the pot is covered and the stew simmers over low heat for 45 minutes to an hour. The longer it cooks, the paper writes, the more tender and flavorful the meat becomes.",
+                "In Ethiopia, siga wat also marks the big moments. According to Eastleigh Voice it is cooked for family gatherings, for holidays such as Meskel and Timkat, for weddings and other communal events, and it is served with injera. Rough Guides' guide to Ethiopia distinguishes two broad kinds of wat, which it spells wot: key wot, the hot red stew made with berbere, and alicha wot, the yellow, milder one, with no berbere.",
+              ],
+            },
+            {
+              heading: "Tibs, meat stir-fried in the pan",
+              paragraphs: [
+                "Tibs is a dish of high heat and little time. The food magazine Food Republic describes tibs as small slices or chunks of meat, beef or lamb, quick-fried in butter with onion and garlic. Rough Guides lists siga tibs, meat fried with peppers, among the very popular dishes in Ethiopia.",
+                "The National, in Abu Dhabi, in a piece on dishes for Ethiopian New Year, describes tibs arriving at the table sizzling in a clay pot: meat pan-fried with coarse slices of onion and peppers. According to the article, you hear and smell it before it reaches you. The amount of spice and vegetables varies from home to home and from restaurant to restaurant, but the meat has to be the star.",
+                "Tibs also has a social role. According to Food Republic, in Ethiopian tradition it is a celebration dish, served in honor of a special event or a special guest.",
+              ],
+            },
+            {
+              heading: "Stew or stir-fry: how siga wat and tibs differ",
+              paragraphs: [
+                "The first difference is time. In siga wat the meat cooks in a covered pot, in a sauce of onion and berbere, until it turns tender. In tibs, small pieces of meat meet a hot pan for a short time, together with onion and peppers.",
+                "The serving is different too. A stew like siga wat is piled on the injera, as SBS describes, so the bread soaks up the sauce. Tibs, according to The National, comes to the table still sizzling in its clay pot.",
+                "And so is the moment: according to Eastleigh Voice siga wat is a stew for family gatherings and holidays, and according to Food Republic tibs is a dish served in honor of a special guest. What about the heat at our place? Siga wat can be ordered spicy or mild, and tibs is stir-fried with hot pepper.",
+              ],
+            },
+            {
+              heading: "Firfir: a meal of torn injera",
+              paragraphs: [
+                "Firfir, also called fitfit, is injera torn into pieces and tossed with sauces or stews, as Food Republic describes it. According to Rough Guides, injera firfir, torn pieces of injera soaked in key wot, is a standard breakfast in Ethiopia.",
+                "Balinjera's menu has three such dishes. Firfir: pieces of injera stir-fried with onion and berbere, a spicy Ethiopian seasoning. Siga firfir: pieces of injera with meat in red sauce, with three vegan sides. And injera firfir, which on our menu is a salad with small pieces of injera.",
+                "For the other dishes, from shiro to doro wat, see the Ethiopian dishes glossary here on the blog.",
+              ],
+            },
+            {
+              heading: "Siga wat and tibs at Balinjera",
+              paragraphs: [
+                "On our menu, siga wat is a beef stew with onion, garlic and Ethiopian seasoning, spicy or mild, with two vegan sides. In the same part of the menu is doro wat, a chicken stew with egg, onion, garlic and hot spicy seasoning.",
+                "Tibs comes for one or for two: meat cubes stir-fried in a pan with hot pepper and onion, with two vegetarian sides and a small salad. Meat dishes also appear in the shared platters, for example Meat Balinjera for two, where you choose two meats.",
+                "Our dishes are built around fresh injera made from teff flour, in a kosher kitchen in Kerem HaTeimanim: certified by the Rabanut Tel Aviv (Regila level), a meat restaurant with no dairy on the premises. And after a spicy stew, a cup of buna, Ethiopian coffee, is a good way to end the meal.",
+              ],
+            },
+          ],
+          relatedLink: { label: "See the full menu", path: "/menu" },
+          sources: [
+            {
+              label: "Eastleigh Voice: How to make Ethiopia's iconic beef stew Sega Wat at home (2025)",
+              url: "https://eastleighvoice.co.ke/food/244121/how-to-make-ethiopias-iconic-beef-stew-sega-wat-at-home",
+            },
+            {
+              label: "SBS Food: About Ethiopian food (2021)",
+              url: "https://www.sbs.com.au/food/article/about-ethiopian-food/r3yc1w9cf",
+            },
+            {
+              label: "The National: Eight must-try dishes for Ethiopian New Year in the UAE (2022)",
+              url: "https://www.thenationalnews.com/lifestyle/food/2022/09/08/eight-must-try-dishes-for-ethiopian-new-year-in-the-uae",
+            },
+            {
+              label: "Rough Guides: Food and drink in Ethiopia",
+              url: "https://www.roughguides.com/destinations/africa/ethiopia/eating-and-drinking",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
             },
           ],
         },

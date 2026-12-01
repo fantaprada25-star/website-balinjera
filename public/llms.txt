@@ -12,7 +12,7 @@ Important details:
 - Hours: Sunday–Thursday 12:00–20:00, Friday 11:00–15:00, Saturday closed. Holiday hours may differ: see the site footer or call.
 - Phone: 03-525-2527
 - Email: fantaprada25@gmail.com
-- Last updated: 2026-09-29
+- Last updated: 2026-12-01
 
 ## Key Pages
 
@@ -33,19 +33,20 @@ Important details:
 
 ## Articles
 
-- [What is injera?](https://www.balinjera.com/blog/injera-heart-of-meal): Ethiopia's teff flatbread and its role in the meal.
+- [What is injera?](https://www.balinjera.com/blog/injera-heart-of-meal): Ethiopia's teff flatbread: where its sour taste comes from, how it is traditionally made and how it is shared. With sources.
 - [How to eat injera](https://www.balinjera.com/blog/how-to-eat-injera): A first-visit guide to eating by hand from a shared platter.
-- [Doro wat, tibs and other dishes](https://www.balinjera.com/blog/ethiopian-dishes-glossary): What is in each Ethiopian dish and how to choose.
+- [Ethiopian dishes glossary](https://www.balinjera.com/blog/ethiopian-dishes-glossary): Wat, tibs, firfir, shiro and more: what is in each Ethiopian dish and how to choose.
 - [Is injera gluten-free?](https://www.balinjera.com/blog/injera-gluten-free): Teff, wheat and what to check.
-- [What is buna?](https://www.balinjera.com/blog/ethiopian-coffee-buna): Ethiopian coffee, by the cup or in a pot.
+- [Buna: Ethiopian coffee and the coffee ceremony](https://www.balinjera.com/blog/ethiopian-coffee-buna): Where coffee comes from, Ethiopia's traditional coffee ceremony, and how we serve buna: by the cup or in a pot. With sources.
 - [Vegan Ethiopian food near Carmel Market](https://www.balinjera.com/blog/vegan-ethiopian-carmel-market): What to order as a vegan.
 - [Kosher restaurant near Carmel Market](https://www.balinjera.com/blog/kosher-ethiopian-food-carmel-market): Balinjera's kosher certification in detail.
 - [Kerem HaTeimanim and Carmel Market](https://www.balinjera.com/blog/kerem-hateimanim-guide): Where the restaurant is.
 - [Eating together at Balinjera](https://www.balinjera.com/blog/eat-together-balinjera): Shared Ethiopian dining.
 - [Ethiopian catering in Tel Aviv](https://www.balinjera.com/blog/ethiopian-catering-events-tel-aviv): Catering and group events.
-- [What is Sigd?](https://www.balinjera.com/blog/sigd-ethiopian-jewish-holiday): The holiday of Ethiopian Jews (Beta Israel) and its festive meal. In 2026: November 9.
+- [What is Sigd?](https://www.balinjera.com/blog/sigd-ethiopian-jewish-holiday): The holiday of Ethiopian Jews (Beta Israel) and its festive meal. It falls on the 29th of Cheshvan (in 2026: November 9).
 - [Ethiopian Jewish food](https://www.balinjera.com/blog/ethiopian-jewish-beta-israel-food): How Beta Israel cooked: kessim slaughter, meat for feasts, dabo and doro wat for Shabbat. With sources.
 - [What is doro wat?](https://www.balinjera.com/blog/doro-wat-ethiopian-chicken-stew): Ethiopia's festive chicken stew, its kosher version and how it differs from siga wat. With sources.
+- [Siga wat vs tibs](https://www.balinjera.com/blog/siga-wat-tibs-ethiopian-stew): Ethiopia's slow-cooked beef stew and its stir-fried meat dish, firfir, and how they appear on our menu. With sources.
 
 Every article is also available in English by adding `?lang=en` to its URL.
 
