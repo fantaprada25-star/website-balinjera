@@ -76,6 +76,9 @@ export const BALINJERA_TRIPADVISOR_HREF =
 // Public list of Google reviews for the place (not a directions link).
 export const BALINJERA_GOOGLE_REVIEWS_HREF =
   "https://search.google.com/local/reviews?placeid=ChIJkS1XOoRMHRURRyqhiUCrnxE";
+// Opens Google's own review form for the place (same place id as above).
+export const BALINJERA_GOOGLE_WRITE_REVIEW_HREF =
+  "https://search.google.com/local/writereview?placeid=ChIJkS1XOoRMHRURRyqhiUCrnxE";
 // Press coverage listed on the About page. Summaries live in
 // balinjeraCopy[lang].aboutPage.press.summaries, keyed by id (same keys in HE and EN).
 export type BalinjeraPressMention = {
@@ -106,39 +109,29 @@ export const BALINJERA_PRESS_MENTIONS = [
 ] as const satisfies readonly BalinjeraPressMention[];
 
 export type BalinjeraPressId = (typeof BALINJERA_PRESS_MENTIONS)[number]["id"];
-// Reviews shown in the home carousel. Short excerpts of real public reviews,
+// Google reviews shown in the home carousel. Excerpts of real public reviews,
 // cut but never reworded, first name + initial only, never translated.
-// Averages read on the public platform pages; refresh them each monthly cycle.
-export type BalinjeraReviewPlatform = "google" | "tripadvisor";
-
+// Averages, counts and reviews are read on the public platform pages; refresh
+// them each monthly cycle. Never mark them up as Review/AggregateRating.
 export const BALINJERA_REVIEW_PLATFORMS = {
   google: {
     name: "Google",
     rating: 4.7,
-    countFloor: 1500,
+    count: 1588,
     href: BALINJERA_GOOGLE_REVIEWS_HREF,
     checkedAt: "2026-12-15",
   },
   tripadvisor: {
     name: "Tripadvisor",
     rating: 4.7,
+    // Rounded down, shown with a "+".
     countFloor: 170,
     href: BALINJERA_TRIPADVISOR_HREF,
     checkedAt: "2026-12-15",
   },
-} as const satisfies Record<
-  BalinjeraReviewPlatform,
-  {
-    name: string;
-    rating: number;
-    countFloor: number;
-    href: string;
-    checkedAt: string;
-  }
->;
+} as const;
 
 export type BalinjeraReview = {
-  platform: BalinjeraReviewPlatform;
   author: string;
   year: string;
   rating: 4 | 5;
@@ -147,21 +140,26 @@ export type BalinjeraReview = {
 
 export const BALINJERA_REVIEWS: Record<BalinjeraLang, readonly BalinjeraReview[]> = {
   he: [
-    { platform: "google", author: "Sigal S.", year: "2026", rating: 5, text: "בית אוכל מתוק, צנוע ואוטנטי." },
-    { platform: "tripadvisor", author: "Inbal B.", year: "2025", rating: 5, text: "מסעדה נקיה, אוכל טעים, אוירה נינוחה ונעימה." },
-    { platform: "google", author: "Sapir S.", year: "2026", rating: 5, text: "אוכל טעים וכיפי, שירות נהדר!" },
-    { platform: "google", author: "Elad C.", year: "2026", rating: 5, text: "היה טעים, פיקנטי אבל לא חריף מדי, ומשביע." },
-    { platform: "tripadvisor", author: "Eli S.", year: "2025", rating: 5, text: "מקום מדהים !! אוכל מדהים !!" },
-    { platform: "google", author: "Avner S.", year: "2026", rating: 5, text: "ממליץ על מנת פסטיבל." },
+    { author: "Sigal S.", year: "2026", rating: 5, text: "בית אוכל מתוק, צנוע ואוטנטי. אני אוהבת להתנסות בכמה שיותר טעמים." },
+    { author: "David B.", year: "2026", rating: 5, text: "וואו פשוט וואו, האוכל היה כל כך טעים ומשביע אני חזרתי כבר שלושה פעמים…" },
+    { author: "Elad C.", year: "2026", rating: 5, text: "היה טעים, פיקנטי אבל לא חריף מדי, ומשביע. מקום קטן ואינטימי עם צוות מקסים" },
+    { author: "Sofia", year: "2026", rating: 5, text: "אוכל אתיופי אותנטי ומאוד טעים!!! אווירה במקום נעימה ! ממליצה בחום" },
+    { author: "Moty A.", year: "2026", rating: 5, text: "המנה הטבעונית הייתה מעולה, תבשילים מטובלים ומיוחדים עם אינג׳ירה חמצמצה כמו שרק המטבח האתיופי יודע להכין." },
+    { author: "Rinat S.", year: "2026", rating: 5, text: "…בלב תל אביב מסעדה קטנה מלאה אור ואהבה ובעיקר אוכל טעים ומזין…" },
+    { author: "Yosef Y.", year: "2026", rating: 5, text: "האוכל במקום היה מצויין, האווירה במקום מאוד מסורתית…" },
+    { author: "כוכי י.", year: "2026", rating: 5, text: "וואו מקום מקסים אווירה טובה מוסיקה רגועה וכייפית…" },
+    { author: "Amir N.", year: "2026", rating: 5, text: "מסעדה ביתית נעימה וטעימה, שירות מצוין…" },
   ],
   en: [
-    { platform: "google", author: "Haninah L.", year: "2026", rating: 5, text: "The food is fresh and the atmosphere is cozy and cheerful." },
-    { platform: "tripadvisor", author: "Eitan", year: "2026", rating: 5, text: "Kind and friendly staff." },
-    { platform: "google", author: "Shani G.", year: "2026", rating: 5, text: "There’s options for everyone, meat eaters and vegetarian or vegan." },
-    { platform: "google", author: "Lynne B.", year: "2026", rating: 5, text: "Freshly made with love. Great atmosphere." },
-    { platform: "tripadvisor", author: "Harold B.", year: "2025", rating: 5, text: "Great food, friendly service." },
-    { platform: "google", author: "Julia D.", year: "2026", rating: 5, text: "balinjera is a must-visit every time we’re in tel aviv!" },
-    { platform: "google", author: "Laura", year: "2026", rating: 5, text: "A really warm place with good food…" },
+    { author: "Haninah L.", year: "2026", rating: 5, text: "…Balinjera is a great stand-out. The food is fresh and the atmosphere is cozy and cheerful." },
+    { author: "Brian A.", year: "2026", rating: 5, text: "Best of the best! My first time trying Ethiopian and I left completely obsessed." },
+    { author: "Shani G.", year: "2026", rating: 5, text: "The food is so good and the service is spectacular! Will definitely go again." },
+    { author: "Oscar H.", year: "2026", rating: 5, text: "Delicious. So different. My first time eating Ethiopian food. Loved that it was kosher. Highly recommend." },
+    { author: "Julia D.", year: "2026", rating: 5, text: "balinjera is a must-visit every time we’re in tel aviv!" },
+    { author: "Laura", year: "2026", rating: 5, text: "A really warm place with good food, the hostess recommandations were on point and we really enjoyed our food." },
+    { author: "Lynne B.", year: "2026", rating: 5, text: "Freshly made with love. Great atmosphere." },
+    { author: "Leo S.", year: "2026", rating: 5, text: "Very cute restaurant" },
+    { author: "Patrick C.", year: "2026", rating: 5, text: "Smiling great choice of delicious food. Interesting Ethiopian beer. Will be back soon" },
   ],
 };
 export const BALINJERA_PHONE_DISPLAY = "03-525-2527";
@@ -433,10 +431,6 @@ export const balinjeraCopy = {
       title: "איך בא לי אינג׳ירה",
       body: "משמעות השם של המקום הוא משחק מילים בין המילה אינג׳ירה שהוא הלחם האתיופי הלאומי, והמילה באלינג׳רה באמהרית שמשמעותה לאכול ביחד, הדרך המסורתית לאכול באתיופיה היא במשותף.",
     },
-    quote: {
-      body: "אחת מתחנות הביקור שלי בשוק הכרמל היתה מסקרנת במיוחד: ״באלינג׳רה״ מסעדה אתיופית שהוקמה ע״י פאנטה. התרגום של שם המסעדה הוא: ״ביחד״ וכך גם היתה התחושה שלי הן לגבי המקום והן לגבי הדרך שאוכלים כאן. זאת הפעם הראשונה שלי במסעדה אתיופית ואני שמח שניסיתי. טעמתי אוכל נהדר ומפתיע מאוד.",
-      cite: "שאול לוי",
-    },
     reviews: {
       eyebrow: "מה אומרים עלינו",
       title: "ביקורות של אורחים",
@@ -449,7 +443,9 @@ export const balinjeraCopy = {
       play: "הפעלת הגלילה",
       carouselLabel: "ביקורות אורחים",
       starsLabel: "מתוך 5 כוכבים",
-      guestLabel: "אורח במסעדה",
+      businessName: "באלינג׳רה",
+      write: "כתיבת ביקורת",
+      writeLabel: "כתיבת ביקורת על באלינג׳רה ב-Google (נפתח בלשונית חדשה)",
     },
     aboutPage: {
       eyebrow: "אודות באלינג׳רה",
@@ -1941,10 +1937,6 @@ export const balinjeraCopy = {
       title: "Craving injera",
       body: "The restaurant name is a play on the word injera, Ethiopia's national bread, and the Amharic word Balinjera, meaning to eat together. Traditionally, Ethiopian food is shared around the same table.",
     },
-    quote: {
-      body: "One of my visits near Carmel Market was especially intriguing: Balinjera, an Ethiopian restaurant founded by Fanta. The restaurant name means together, and that was exactly the feeling I had in the place and in the way people eat here. It was my first time in an Ethiopian restaurant and I am glad I tried it. I tasted wonderful and surprising food.",
-      cite: "Shaul Levy",
-    },
     reviews: {
       eyebrow: "What guests say",
       title: "Guest reviews",
@@ -1957,7 +1949,9 @@ export const balinjeraCopy = {
       play: "Play scrolling",
       carouselLabel: "Guest reviews",
       starsLabel: "out of 5 stars",
-      guestLabel: "Restaurant guest",
+      businessName: "Balinjera",
+      write: "Write a review",
+      writeLabel: "Write a review of Balinjera on Google (opens in a new tab)",
     },
     aboutPage: {
       eyebrow: "About Balinjera",
