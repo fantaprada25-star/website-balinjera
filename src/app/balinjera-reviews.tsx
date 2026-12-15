@@ -5,38 +5,37 @@ import { useCallback, useEffect, useRef, useState } from "react";
 
 import { GoogleIcon, TripadvisorIcon } from "./balinjera-brand-icons";
 import {
+  BALINJERA_GOOGLE_WRITE_REVIEW_HREF,
   BALINJERA_REVIEWS,
   BALINJERA_REVIEW_PLATFORMS,
   balinjeraCopy,
   type BalinjeraLang,
-  type BalinjeraReviewPlatform,
 } from "./balinjera-content";
 import styles from "./balinjera-home.module.css";
 
 const AUTO_ADVANCE_MS = 6000;
-
-function PlatformIcon({ platform }: { platform: BalinjeraReviewPlatform }) {
-  return platform === "google" ? (
-    <GoogleIcon className={styles["reviewLogoGoogle"]} />
-  ) : (
-    <TripadvisorIcon className={styles["reviewLogoTripadvisor"]} />
-  );
-}
+const STARS = "★★★★★";
+// Background colours of Google's default letter avatars.
+const AVATAR_COLORS = ["#1a73e8", "#c5221f", "#188038", "#8430ce", "#b06000", "#00796b"];
 
 function Stars({ label, rating }: { label: string; rating: number }) {
   return (
     <span className={styles["reviewStars"]} role="img" aria-label={`${rating} ${label}`}>
-      {"★★★★★".slice(0, Math.round(rating))}
-      <span aria-hidden="true" className={styles["reviewStarsEmpty"]}>
-        {"★★★★★".slice(Math.round(rating))}
+      <span aria-hidden="true">{STARS}</span>
+      <span
+        aria-hidden="true"
+        className={styles["reviewStarsFill"]}
+        style={{ width: `${(rating / 5) * 100}%` }}
+      >
+        {STARS}
       </span>
     </span>
   );
 }
 
 export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
-  const copy = balinjeraCopy[lang];
-  const text = copy.reviews;
+  const text = balinjeraCopy[lang].reviews;
+  const { google, tripadvisor } = BALINJERA_REVIEW_PLATFORMS;
   const reviews = BALINJERA_REVIEWS[lang];
   const trackRef = useRef<HTMLUListElement>(null);
   const sectionRef = useRef<HTMLElement>(null);
@@ -113,41 +112,36 @@ export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
       aria-labelledby="home-reviews-title"
     >
       <div className={styles["reviewsHeader"]} data-balinjera-animate="fade-up">
-        <div className={styles["quoteMark"]} aria-hidden="true">
-          <span>“</span>
-        </div>
         <p className={styles["eyebrow"]}>{text.eyebrow}</p>
         <h2 id="home-reviews-title">{text.title}</h2>
-        <ul className={styles["reviewBadges"]}>
-          {(Object.keys(BALINJERA_REVIEW_PLATFORMS) as BalinjeraReviewPlatform[]).map(
-            (key) => {
-              const platform = BALINJERA_REVIEW_PLATFORMS[key];
-              return (
-                <li key={key}>
-                  <a
-                    className={styles["reviewBadge"]}
-                    href={platform.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${text.allLabel}${platform.name}: ${platform.rating} ${text.starsLabel}, ${platform.countFloor.toLocaleString(locale)}+ ${text.countLabel}`}
-                  >
-                    <PlatformIcon platform={key} />
-                    <span className={styles["reviewBadgeText"]}>
-                      <span className={styles["reviewBadgeName"]}>{platform.name}</span>
-                      <span className={styles["reviewBadgeScore"]}>
-                        <strong>{platform.rating.toFixed(1)}</strong>
-                        <Stars label={text.starsLabel} rating={platform.rating} />
-                      </span>
-                      <span className={styles["reviewBadgeCount"]}>
-                        {platform.countFloor.toLocaleString(locale)}+ {text.countLabel}
-                      </span>
-                    </span>
-                  </a>
-                </li>
-              );
-            }
-          )}
-        </ul>
+      </div>
+
+      <div className={styles["reviewsSummary"]}>
+        <GoogleIcon className={styles["reviewsSummaryLogo"]} />
+        <div className={styles["reviewsSummaryText"]}>
+          <p className={styles["reviewsSummaryName"]}>{text.businessName}</p>
+          <p className={styles["reviewsSummaryScore"]}>
+            <strong>{google.rating.toFixed(1)}</strong>
+            <Stars label={text.starsLabel} rating={google.rating} />
+            <a
+              href={google.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${text.allLabel}${google.name}: ${google.count.toLocaleString(locale)} ${text.countLabel}`}
+            >
+              {google.count.toLocaleString(locale)} {text.countLabel}
+            </a>
+          </p>
+        </div>
+        <a
+          className={styles["reviewsWrite"]}
+          href={BALINJERA_GOOGLE_WRITE_REVIEW_HREF}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={text.writeLabel}
+        >
+          {text.write}
+        </a>
       </div>
 
       <div
@@ -169,44 +163,32 @@ export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
           ref={trackRef}
           aria-live={autoPlaying ? "off" : "polite"}
         >
-          <li className={styles["reviewCard"]} aria-roledescription="slide">
-            <blockquote>{copy.quote.body}</blockquote>
-            <p className={styles["reviewFooter"]}>
-              <span className={styles["reviewAuthor"]}>
-                <strong>{copy.quote.cite}</strong>
-                <span>{text.guestLabel}</span>
-              </span>
-            </p>
-          </li>
-          {reviews.map((review) => {
-            const platform = BALINJERA_REVIEW_PLATFORMS[review.platform];
-            return (
-              <li
-                className={styles["reviewCard"]}
-                aria-roledescription="slide"
-                key={`${review.platform}-${review.author}`}
-              >
+          {reviews.map((review, index) => (
+            <li
+              className={styles["reviewCard"]}
+              aria-roledescription="slide"
+              key={review.author}
+            >
+              <div className={styles["reviewHead"]}>
+                <span
+                  className={styles["reviewAvatar"]}
+                  style={{ background: AVATAR_COLORS[index % AVATAR_COLORS.length] }}
+                  aria-hidden="true"
+                >
+                  {review.author.charAt(0)}
+                </span>
+                <strong className={styles["reviewAuthor"]}>
+                  <bdi>{review.author}</bdi>
+                </strong>
+                <GoogleIcon className={styles["reviewCardLogo"]} />
+              </div>
+              <p className={styles["reviewMeta"]}>
                 <Stars label={text.starsLabel} rating={review.rating} />
-                <blockquote>{review.text}</blockquote>
-                <p className={styles["reviewFooter"]}>
-                  <span className={styles["reviewAuthor"]}>
-                    <strong dir="auto">{review.author}</strong>
-                    <span>{review.year}</span>
-                  </span>
-                  <a
-                    className={styles["reviewSource"]}
-                    href={platform.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label={`${text.allLabel}${platform.name}`}
-                  >
-                    <PlatformIcon platform={review.platform} />
-                    <span>{platform.name}</span>
-                  </a>
-                </p>
-              </li>
-            );
-          })}
+                <span>{review.year}</span>
+              </p>
+              <blockquote dir="auto">{review.text}</blockquote>
+            </li>
+          ))}
         </ul>
 
         <div className={styles["reviewsControls"]}>
@@ -226,6 +208,26 @@ export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
           </button>
         </div>
       </div>
+
+      <p className={styles["reviewsLinks"]}>
+        <a href={google.href} target="_blank" rel="noopener noreferrer">
+          {text.allLabel}
+          {google.name}
+        </a>
+        <a
+          className={styles["reviewsTripadvisor"]}
+          href={tripadvisor.href}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <TripadvisorIcon />
+          <span>
+            {tripadvisor.name} <bdi>{tripadvisor.rating.toFixed(1)}</bdi> ·{" "}
+            <bdi dir="ltr">{tripadvisor.countFloor.toLocaleString(locale)}+</bdi>{" "}
+            {text.countLabel}
+          </span>
+        </a>
+      </p>
     </section>
   );
 }

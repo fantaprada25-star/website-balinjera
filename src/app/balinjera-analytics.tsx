@@ -69,7 +69,8 @@ function classifyClick(href: string): TrackedClickName | null {
   if (isHost("wolt.com")) return "order_click";
   if (
     isHost("tripadvisor.com") ||
-    (host === "search.google.com" && url.pathname.startsWith("/local/reviews"))
+    (host === "search.google.com" &&
+      /^\/local\/(reviews|writereview)/.test(url.pathname))
   ) {
     return "review_click";
   }
