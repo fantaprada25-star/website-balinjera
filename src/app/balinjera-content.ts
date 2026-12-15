@@ -1506,7 +1506,7 @@ export const balinjeraCopy = {
             {
               heading: "2015: הידיעה על מסעדת שף אתיופית",
               paragraphs: [
-                "באוקטובר 2015 דיווח טיים אאוט תל אביב שמסעדת שף אתיופית ראשונה עומדת להיפתח בעיר, עוד לפני סוף השנה. לפי הכתבה, מאחורי המסעדה עמדו פאנטה, עורכת דין ודוגמנית, והסטנדאפיסט שמואל ברו, שהכירו יותר מעשור קודם לכן על הסט של טלנובלה. פאנטה סיפרה שאכלה במסעדות אתיופיות בארץ ובעולם, ושחסרה לה מסעדה אתיופית מוקפדת, ברמה של מסעדת שף.",
+                "באוקטובר 2015 דיווח טיים אאוט תל אביב שמסעדת שף אתיופית ראשונה עומדת להיפתח בעיר, עוד לפני סוף השנה. לפי הכתבה, מאחורי המסעדה עמדו פאנטה, עורכת דין, והסטנדאפיסט שמואל ברו, שהכירו יותר מעשור קודם לכן על הסט של טלנובלה. פאנטה סיפרה שאכלה במסעדות אתיופיות בארץ ובעולם, ושחסרה לה מסעדה אתיופית מוקפדת, ברמה של מסעדת שף.",
                 "כתבה של הארץ באנגלית, שפורסמה מחדש בבלוג Ethiopia Today, הוסיפה עוד פרטים. הסט היה של מה שתוכנן להיות אופרת הסבון הישראלית-אתיופית הראשונה. הסדרה לא יצאה לדרך, אבל שלושה מאנשיה נשארו חברים: פאנטה, שמואל ברו ודויד ברהני, אז שחקן שעוד חיפש את דרכו, שבעידוד שותפיו למד בהמשך בישול בבית הספר תדמור ועבד עם שפים מוכרים, ביניהם רפי כהן ממסעדת רפאל. לפי הכתבה, אחרי ארוחה ביתית אצל אמו של ברהני הם החליטו לפתוח מסעדה שתתבסס על הבישול שלה.",
                 "גם הכיוון הוגדר כבר אז. לפי הארץ, המטרה הייתה לקרב גם את מי שאוכל אתיופי נראה לו זר או חריף מדי: בניגוד לרוב המסעדות האתיופיות, תוכננו מנות ראשונות וקינוחים, ואת רמת החריפות אפשר היה לכוון בכל מנה.",
               ],
@@ -1583,7 +1583,7 @@ export const balinjeraCopy = {
               heading: "מעריכת דין למסעדנית",
               paragraphs: [
                 "בעמוד האודות סיפרנו בקצרה איך פאנטה, ילידת אתיופיה, עזבה את עריכת הדין וחזרה אל המטבח שבו גדלה. מאז שבאלינג׳רה נפתחה ב-2015, גם העיתונות סיפרה את הסיפור הזה, כל כלי תקשורת מזווית אחרת, ומהכתבות האלה אפשר להשלים את התמונה.",
-                "ב-2018 תיאר אותה מגזין האוכל TASTE כעורכת דין שהפכה למסעדנית. שבע שנים אחר כך כתבה אדינה זוסמן ב-Hadassah Magazine שפאנטה עבדה בעבר כעורכת דין וגם כדוגמנית, ושלפני כעשור עברה לעולם האוכל כי רצתה לתרום לקידום התרבות האתיופית.",
+                "ב-2018 תיאר אותה מגזין האוכל TASTE כעורכת דין שהפכה למסעדנית. שבע שנים אחר כך כתבה אדינה זוסמן ב-Hadassah Magazine שפאנטה עבדה בעבר כעורכת דין, ושלפני כעשור עברה לעולם האוכל כי רצתה לתרום לקידום התרבות האתיופית.",
                 "ב-Ynetnews, אתר החדשות באנגלית של Ynet, בכתבה של אמיר קמינר מ-2025 על חמש מסעדניות ישראליות-אתיופיות, פאנטה מספרת שההורים שלה לא הבינו את הצעד. מבחינתם היא ויתרה על תואר, על חליפה ועל כל מה שנחשב סימן להצלחה. היא מצדה חיפשה, אחרי שנים של התמקדות בקריירה, משהו שיש בו משמעות.",
               ],
             },
@@ -3015,7 +3015,7 @@ export const balinjeraCopy = {
             {
               heading: "2015: news of an Ethiopian chef restaurant",
               paragraphs: [
-                "In October 2015, Time Out Tel Aviv reported that the city's first Ethiopian chef restaurant was about to open, before the end of the year. According to the article, the people behind it were Fanta, a lawyer and model, and the stand-up comedian Shmuel Beru, who had met more than a decade earlier on the set of a telenovela. Fanta said she had eaten at Ethiopian restaurants in Israel and around the world, and that she missed a refined Ethiopian restaurant, at the level of a chef restaurant.",
+                "In October 2015, Time Out Tel Aviv reported that the city's first Ethiopian chef restaurant was about to open, before the end of the year. According to the article, the people behind it were Fanta, a lawyer, and the stand-up comedian Shmuel Beru, who had met more than a decade earlier on the set of a telenovela. Fanta said she had eaten at Ethiopian restaurants in Israel and around the world, and that she missed a refined Ethiopian restaurant, at the level of a chef restaurant.",
                 "A Haaretz piece in English, reposted on the blog Ethiopia Today, filled in more of the picture. The set was for what was meant to be the first Israeli-Ethiopian soap opera. The show never got off the ground, but three of the people involved stayed friends: Fanta, Shmuel Beru and Dawid Barhani, then a struggling actor, who later, with his partners' encouragement, trained at the Tadmor culinary school and worked with well-known chefs, among them Rafi Cohen of Raphael restaurant. According to the piece, after a home-cooked meal at Barhani's mother's, they decided to open a restaurant based on her cooking.",
                 "The direction was set early, too. According to Haaretz, the aim was to win over people who found Ethiopian food unfamiliar or too spicy: unlike most Ethiopian restaurants, starters and desserts were planned, and the heat could be adjusted in every dish.",
               ],
@@ -3092,7 +3092,7 @@ export const balinjeraCopy = {
               heading: "From lawyer to restaurateur",
               paragraphs: [
                 "On our About page we tell, in a few lines, how Fanta, who was born in Ethiopia, left the law and went back to the kitchen she grew up in. Since Balinjera opened in 2015, the press has told that story too, each outlet from its own angle, and together those articles fill in the picture.",
-                "In 2018 the food magazine TASTE described her as a lawyer turned restaurateur. Seven years later, Adeena Sussman wrote in Hadassah Magazine that Fanta had worked as a lawyer and also as a model, and that about a decade earlier she had moved into food because she wanted to help promote Ethiopian culture.",
+                "In 2018 the food magazine TASTE described her as a lawyer turned restaurateur. Seven years later, Adeena Sussman wrote in Hadassah Magazine that Fanta had worked as a lawyer, and that about a decade earlier she had moved into food because she wanted to help promote Ethiopian culture.",
                 "In a 2025 piece by Amir Kaminer on Ynetnews, the English-language site of Ynet, about five Ethiopian-Israeli women restaurateurs, Fanta recalls that her parents did not understand the move. To them she was giving up a degree, a suit and everything that signals success. She, after years focused on her career, was looking for something with meaning.",
               ],
             },
