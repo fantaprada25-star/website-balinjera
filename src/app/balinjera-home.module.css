@@ -346,7 +346,9 @@
 }
 
 /* Google reviews module: Google's own greys, blue and yellow on purpose, so it
-   reads as a Google widget. Two-class selectors beat `.root a` / `.root h2`. */
+   reads as a Google widget. Element rules start with `.reviewsSection` so they
+   beat `.root a` / `.root blockquote` whatever the stylesheet order (it differs
+   between dev and production). */
 .reviewsSection {
   --g-text: #202124;
   --g-muted: #5f6368;
@@ -392,8 +394,8 @@
   font-family: var(--g-font);
 }
 
-.reviewsSummary p,
-.reviewCard .reviewMeta,
+.reviewsSection .reviewsSummary p,
+.reviewsSection .reviewMeta,
 .reviewsSection .reviewsLinks {
   font-family: var(--g-font);
 }
@@ -447,13 +449,13 @@
   font-size: 20px;
 }
 
-.reviewsSummaryScore a,
-.reviewsLinks a {
+.reviewsSection .reviewsSummaryScore a,
+.reviewsSection .reviewsLinks a {
   color: var(--g-blue);
 }
 
-.reviewsSummaryScore a:hover,
-.reviewsLinks a:hover {
+.reviewsSection .reviewsSummaryScore a:hover,
+.reviewsSection .reviewsLinks a:hover {
   text-decoration: underline;
 }
 
@@ -573,7 +575,7 @@
   font-size: 13px;
 }
 
-.reviewCard blockquote {
+.reviewsSection .reviewCard blockquote {
   margin: 0;
   font-family: var(--g-font);
   font-size: 16px;
@@ -626,7 +628,7 @@
   align-items: center;
 }
 
-.reviewsLinks .reviewsTripadvisor {
+.reviewsSection .reviewsLinks .reviewsTripadvisor {
   gap: 6px;
   color: var(--g-muted);
 }
