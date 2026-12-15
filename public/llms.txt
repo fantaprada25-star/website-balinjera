@@ -17,7 +17,7 @@ Important details:
 ## Key Pages
 
 - [Home](https://www.balinjera.com/): Main restaurant page with overview, hours, contact details, FAQ and ordering links.
-- [About](https://www.balinjera.com/about): The story of Fanta, the founder, and of Balinjera's Ethiopian-Jewish kitchen.
+- [About](https://www.balinjera.com/about): The story of Fanta, the founder, and of Balinjera's Ethiopian-Jewish kitchen. Includes an "In the press" list of articles written about the restaurant since 2015, with links.
 - [Menu](https://www.balinjera.com/menu): Full menu with prices.
 - [Events and Catering](https://www.balinjera.com/events): Private events, catering, and group meal inquiries.
 - [Blog](https://www.balinjera.com/blog): Guides to Ethiopian food, injera, kosher dining and eating together.
@@ -47,6 +47,9 @@ Important details:
 - [Ethiopian Jewish food](https://www.balinjera.com/blog/ethiopian-jewish-beta-israel-food): How Beta Israel cooked: kessim slaughter, meat for feasts, dabo and doro wat for Shabbat. With sources.
 - [What is doro wat?](https://www.balinjera.com/blog/doro-wat-ethiopian-chicken-stew): Ethiopia's festive chicken stew, its kosher version and how it differs from siga wat. With sources.
 - [Siga wat vs tibs](https://www.balinjera.com/blog/siga-wat-tibs-ethiopian-stew): Ethiopia's slow-cooked beef stew and its stir-fried meat dish, firfir, and how they appear on our menu. With sources.
+- [Balinjera since 2015](https://www.balinjera.com/blog/balinjera-tel-aviv-since-2015): The restaurant's story from its 2015 opening in Kerem HaTeimanim, as told by the press. With sources.
+- [Fanta's story](https://www.balinjera.com/blog/fanta-balinjera-story): How the founder went from law to an Ethiopian kitchen in Tel Aviv. With sources.
+- [The Abayudaya menu](https://www.balinjera.com/blog/abayudaya-menu-hidden-communities): The Ugandan Jewish menu Balinjera cooked for ANU Museum's Hidden Communities week. With sources.
 
 Every article is also available in English by adding `?lang=en` to its URL.
 

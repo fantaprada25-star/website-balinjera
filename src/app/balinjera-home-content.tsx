@@ -10,6 +10,7 @@ import {
   type BalinjeraLang,
 } from "./balinjera-content";
 import styles from "./balinjera-home.module.css";
+import { ReviewsSection } from "./balinjera-reviews";
 import { ReserveSection, SiteButton, arrowFor } from "./balinjera-shell";
 
 export function HomePageContent({ lang }: { lang: BalinjeraLang }) {
@@ -176,15 +177,7 @@ export function HomePageContent({ lang }: { lang: BalinjeraLang }) {
         </div>
       </section>
 
-      <section className={styles["testimonialSection"]}>
-        <div className={styles["quoteMark"]} aria-hidden="true">
-          <span>“</span>
-        </div>
-        <blockquote data-balinjera-animate="fade-up">
-          {copy.quote.body}
-        </blockquote>
-        <cite>{copy.quote.cite}</cite>
-      </section>
+      <ReviewsSection lang={lang} />
 
       <section className={styles["faqSection"]}>
         <h2>{copy.faqTitle}</h2>
