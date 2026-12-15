@@ -461,6 +461,14 @@
   background: linear-gradient(180deg, var(--clear) 30%, var(--gold) 100%);
 }
 
+.socialGreen {
+  background: linear-gradient(
+    180deg,
+    var(--clear) 30%,
+    color-mix(in srgb, var(--green) 55%, var(--pale)) 100%
+  );
+}
+
 .accessibility {
   position: fixed;
   bottom: 8px;

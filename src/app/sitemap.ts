@@ -6,11 +6,11 @@ import { getLanguageAlternates, getLocalizedUrl } from './balinjera-seo'
 // Real content dates, not the build time: Google only trusts lastmod when it
 // is consistently accurate. Bump the matching date when a page's copy changes.
 const STATIC_ROUTE_LAST_MODIFIED: Record<string, string> = {
-  '/': '2026-09-29',
-  '/about': '2026-09-29',
+  '/': '2026-12-15',
+  '/about': '2026-12-15',
   '/menu': '2026-09-29',
   '/events': '2026-09-29',
-  '/blog': '2026-12-01',
+  '/blog': '2026-12-15',
   '/accessibility': '2026-06-17',
 }
 

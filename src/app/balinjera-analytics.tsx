@@ -11,7 +11,8 @@ type TrackedClickName =
   | "phone_click"
   | "whatsapp_click"
   | "order_click"
-  | "directions_click";
+  | "directions_click"
+  | "review_click";
 
 // Local view of the GA queue: @next/third-parties already declares a global
 // `dataLayer` type, so no second global declaration here.
@@ -66,6 +67,12 @@ function classifyClick(href: string): TrackedClickName | null {
     return "whatsapp_click";
   }
   if (isHost("wolt.com")) return "order_click";
+  if (
+    isHost("tripadvisor.com") ||
+    (host === "search.google.com" && url.pathname.startsWith("/local/reviews"))
+  ) {
+    return "review_click";
+  }
   if (
     host === "maps.google.com" ||
     host === "maps.app.goo.gl" ||

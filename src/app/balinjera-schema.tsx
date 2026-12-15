@@ -3,6 +3,7 @@ import {
   BALINJERA_OPENING_HOURS,
   BALINJERA_ORDER_HREF,
   BALINJERA_PHONE_HREF,
+  BALINJERA_TRIPADVISOR_HREF,
   getUpcomingSpecialHours,
   type BalinjeraBlogPost,
   type BalinjeraLang,
@@ -116,6 +117,7 @@ export function buildRestaurantSchema(lang: BalinjeraLang): JsonLd {
     sameAs: [
       'https://www.instagram.com/ethiopianfoodrestaurant/',
       'https://www.facebook.com/Traditional.Ethiopian.Cuisine/',
+      BALINJERA_TRIPADVISOR_HREF,
       BALINJERA_ORDER_HREF,
     ],
   }

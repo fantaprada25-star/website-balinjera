@@ -9,9 +9,13 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
+import { TripadvisorIcon } from "./balinjera-brand-icons";
 import {
   BALINJERA_ACCESSIBILITY_HREF,
+  BALINJERA_FACEBOOK_HREF,
+  BALINJERA_INSTAGRAM_HREF,
   BALINJERA_ORDER_HREF,
+  BALINJERA_TRIPADVISOR_HREF,
   SITEKEPT_URL,
   balinjeraCopy,
   formatOpeningHours,
@@ -309,7 +313,7 @@ function Footer({ lang }: { lang: BalinjeraLang }) {
         <div className={styles["socials"]}>
           <a
             className={styles["socialBrown"]}
-            href="https://www.instagram.com/ethiopianfoodrestaurant/"
+            href={BALINJERA_INSTAGRAM_HREF}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Instagram"
@@ -318,12 +322,21 @@ function Footer({ lang }: { lang: BalinjeraLang }) {
           </a>
           <a
             className={styles["socialGold"]}
-            href="https://www.facebook.com/Traditional.Ethiopian.Cuisine/?locale=he_IL"
+            href={BALINJERA_FACEBOOK_HREF}
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Facebook"
           >
             f
+          </a>
+          <a
+            className={styles["socialGreen"]}
+            href={BALINJERA_TRIPADVISOR_HREF}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Tripadvisor"
+          >
+            <TripadvisorIcon />
           </a>
         </div>
       </div>
