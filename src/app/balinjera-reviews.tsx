@@ -4,12 +4,12 @@ import { ChevronLeft, ChevronRight, Pause, Play } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { GoogleIcon, TripadvisorIcon } from "./balinjera-brand-icons";
-import {
-  BALINJERA_GOOGLE_WRITE_REVIEW_HREF,
-  BALINJERA_REVIEWS,
+// Types only: a value import would ship the whole bilingual content file to the browser.
+import type {
   BALINJERA_REVIEW_PLATFORMS,
   balinjeraCopy,
-  type BalinjeraLang,
+  BalinjeraLang,
+  BalinjeraReview,
 } from "./balinjera-content";
 import styles from "./balinjera-home.module.css";
 
@@ -33,10 +33,22 @@ function Stars({ label, rating }: { label: string; rating: number }) {
   );
 }
 
-export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
-  const text = balinjeraCopy[lang].reviews;
-  const { google, tripadvisor } = BALINJERA_REVIEW_PLATFORMS;
-  const reviews = BALINJERA_REVIEWS[lang];
+type ReviewsSectionProps = {
+  lang: BalinjeraLang;
+  text: (typeof balinjeraCopy)[BalinjeraLang]["reviews"];
+  reviews: readonly BalinjeraReview[];
+  platforms: typeof BALINJERA_REVIEW_PLATFORMS;
+  writeReviewHref: string;
+};
+
+export function ReviewsSection({
+  lang,
+  text,
+  reviews,
+  platforms,
+  writeReviewHref,
+}: ReviewsSectionProps) {
+  const { google, tripadvisor } = platforms;
   const trackRef = useRef<HTMLUListElement>(null);
   const sectionRef = useRef<HTMLElement>(null);
   const [paused, setPaused] = useState(false);
@@ -135,7 +147,7 @@ export function ReviewsSection({ lang }: { lang: BalinjeraLang }) {
         </div>
         <a
           className={styles["reviewsWrite"]}
-          href={BALINJERA_GOOGLE_WRITE_REVIEW_HREF}
+          href={writeReviewHref}
           target="_blank"
           rel="noopener noreferrer"
           aria-label={text.writeLabel}
