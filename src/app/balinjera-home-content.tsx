@@ -4,6 +4,9 @@ import Link from "next/link";
 import ScrollExpandMedia from "@/components/ui/scroll-expansion-hero";
 
 import {
+  BALINJERA_GOOGLE_WRITE_REVIEW_HREF,
+  BALINJERA_REVIEWS,
+  BALINJERA_REVIEW_PLATFORMS,
   BALINJERA_ORDER_HREF,
   balinjeraCopy,
   hrefWithLang,
@@ -177,7 +180,13 @@ export function HomePageContent({ lang }: { lang: BalinjeraLang }) {
         </div>
       </section>
 
-      <ReviewsSection lang={lang} />
+      <ReviewsSection
+        lang={lang}
+        text={copy.reviews}
+        reviews={BALINJERA_REVIEWS[lang]}
+        platforms={BALINJERA_REVIEW_PLATFORMS}
+        writeReviewHref={BALINJERA_GOOGLE_WRITE_REVIEW_HREF}
+      />
 
       <section className={styles["faqSection"]}>
         <h2>{copy.faqTitle}</h2>
