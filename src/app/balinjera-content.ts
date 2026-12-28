@@ -117,9 +117,9 @@ export const BALINJERA_REVIEW_PLATFORMS = {
   google: {
     name: "Google",
     rating: 4.7,
-    count: 1588,
+    count: 1589,
     href: BALINJERA_GOOGLE_REVIEWS_HREF,
-    checkedAt: "2026-12-15",
+    checkedAt: "2026-12-28",
   },
   tripadvisor: {
     name: "Tripadvisor",
@@ -910,14 +910,14 @@ export const balinjeraCopy = {
           excerpt:
             "קייטרינג אתיופי מביא לאירוע מגשים משותפים, אינג׳רה טרייה וחוויית אכילה שמערבת את כל האורחים - מתאים למגוון סוגי אירועים בתל אביב.",
           publishedAt: "2026-07-19",
-          modifiedAt: "2026-07-19",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-dishes-glossary",
           body: [
             {
               heading: "מה מייחד קייטרינג אתיופי",
               paragraphs: [
                 "קייטרינג רגיל נוטה להיות מבוסס על מנות אישיות שמוגשות בנפרד לכל אורח. קייטרינג אתיופי עובד אחרת: המגש המשותף עומד במרכז, וכל האורחים אוכלים ממנו יחד באמצעות אינג׳רה. זו לא רק צורת הגשה, אלא חוויה שמעודדת שיחה ואינטראקציה סביב השולחן.",
-                "בבאלינג׳רה אנחנו מביאים את הגישה הזו לאירועים פרטיים בתל אביב: תפריט מלא, אינג׳רה טרייה שמוכנה מקמח טף, ותבשילים בשריים וטבעוניים לצד. כך אפשר להתאים את האירוע גם לקבוצות שמשלבות אורחים עם צרכי תזונה שונים.",
+                "בבאלינג׳רה אנחנו מביאים את הגישה הזו לאירועים פרטיים בתל אביב, עם תבשילים בשריים וטבעוניים זה לצד זה. כך קל להתאים את הארוחה גם לקבוצה שבה חלק מהאורחים אוכלים בשר וחלק לא. המנות לקוחות מהתפריט שלנו במסעדה, ולכן כדאי להתחיל ממנו.",
               ],
             },
             {
@@ -928,10 +928,24 @@ export const balinjeraCopy = {
               ],
             },
             {
-              heading: "איך זה עובד בפועל",
+              heading: "איך בונים מגשים לקבוצה",
               paragraphs: [
-                "כשמזמינים קייטרינג אתיופי מבאלינג׳רה, אנחנו מגיעים עם תפריט מלא שמבוסס על המנות שמוגשות במסעדה: תבשילי קטניות, ירקות מתובלים, מנות בשריות וטבעוניות, הכל מוגש על אינג׳רה טרייה. האווירה החמה שמאפיינת את המסעדה מגיעה יחד עם האוכל.",
-                "מי שמחפש לגוון את חוויית האירוח באירוע הקרוב, קייטרינג אתיופי הוא דרך להביא טעמים חדשים, סיפור תרבותי עשיר וחוויית אכילה משותפת שמזכירה לאורחים שארוחה טובה היא גם הזדמנות להתחבר.",
+                "התפריט במסעדה נותן מושג טוב לגבי מה שיש במגש. במגש טבעוני לזוג בוחרים 7 תוספות של קטניות וירקות מבושלים. במגש בשרי לזוג יש 2 סוגי בשר לבחירה, 2 אינג׳רות, 4 תוספות צמחוניות וסלט קטן. פסטיבל באלינג׳רה מתאים ל-3 סועדים: 7 תוספות טבעוניות, 3 מנות בשריות, סלט גדול וטחינה אתיופית.",
+                "בקבוצה מעורבת אפשר לשלב מגשים טבעוניים ומגשים בשריים. אלה מנות של המסעדה ולא חבילות קייטרינג: הן עוזרות להבין מה אתם אוהבים, ואת התפריט לאירוע קובעים יחד.",
+              ],
+            },
+            {
+              heading: "במסעדה או אצלכם",
+              paragraphs: [
+                "במסעדה יושבים סביב שולחן משותף בכרם התימנים, ליד שוק הכרמל. זה מתאים לימי הולדת, לארוחות צוות, למפגשים משפחתיים ולטעימת היכרות עם המטבח האתיופי.",
+                "מעדיפים לארח אצלכם? באירועים פרטיים בתל אביב הארוחה כולה באה אליכם, מהתבשילים והתוספות ועד האינג׳רה הטרייה מקמח טף. אם הקבוצה גדולה או שהתאריך מבוקש, כדאי לפנות אלינו מוקדם.",
+              ],
+            },
+            {
+              heading: "מה כותבים לנו בטופס",
+              paragraphs: [
+                "בטופס שבעמוד האירועים ממלאים שם, אימייל, טלפון, תאריך רצוי ומספר משתתפים. עוד לא יודעים בדיוק כמה תהיו? רשמו הערכה וציינו את זה בהודעה.",
+                "בהודעה עצמה ספרו לנו מה חוגגים או מה סוג האירוע, באיזו שעה נוח לכם, אם תרצו לשבת במסעדה או לארח אצלכם, אם מתאים לכם בשרי, טבעוני או גם וגם, ואילו העדפות אוכל יש לאורחים. למשל: ״יום הולדת בערב, אצלנו בבית, חצי מהאורחים טבעונים״. משם נחזור אליכם ונתכנן יחד.",
               ],
             },
           ],
@@ -1037,32 +1051,74 @@ export const balinjeraCopy = {
           excerpt:
             "קורעים, צובטים ואוספים: איך אוכלים אינג׳רה בידיים, באיזו יד נהוג להשתמש ומה מגיע לשולחן בארוחה אתיופית משותפת. מדריך קצר לביקור הראשון.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-28",
           relatedSlug: "injera-heart-of-meal",
           body: [
             {
               heading: "מה מגיע לשולחן",
               paragraphs: [
+                "אינג׳רה אוכלים בידיים, וברוב המקרים ממגש אחד לכל השולחן. בתפריט שלנו יש מגשי אינג׳רה ליחיד, לזוג ולשלושה סועדים, טבעוניים ובשריים, וכולם נאכלים באותה דרך.",
                 "בארוחה אתיופית מסורתית לא מגיעה צלחת אישית לכל סועד. במקום זה מגיע מגש גדול ומשותף: האינג׳רה נפרשת עליו, והתבשילים השונים מונחים עליה בערימות נפרדות, כל אחת בצבע ובטעם משלה.",
-                "לצד המגש מגיעות בדרך כלל אינג׳רות נוספות מגולגלות. אלה כלי העבודה - מהן קורעים את החתיכות שאיתן אוכלים.",
+                "לצד המגש מגיעות בדרך כלל אינג׳רות נוספות, מגולגלות או מקופלות. אלה כלי העבודה: מהן קורעים את החתיכות שאיתן אוכלים.",
               ],
             },
             {
-              heading: "איך אוכלים בפועל",
+              heading: "איך אוכלים אינג׳רה, צעד אחר צעד",
               paragraphs: [
-                "קורעים חתיכה קטנה מהאינג׳רה המגולגלת ביד אחת - מסורתית יד ימין. משתמשים בחתיכה כדי לצבוט או לאסוף מעט מאחד התבשילים, ומכניסים הכל לפה יחד. לא צריך סכין ומזלג, והאינג׳רה עצמה היא גם הכף וגם חלק מהמנה.",
-                "אין סדר קבוע. אפשר לעבור בין תבשילים, לשלב שניים יחד, לחזור למה שאהבתם. ככל שהארוחה מתקדמת, האינג׳רה שמתחת סופגת את הרטבים - וגם היא נאכלת בסוף.",
+                "מתחילים בשטיפת ידיים, כי מכאן והלאה הן הסכו״ם. קורעים ביד ימין חתיכה קטנה מהאינג׳רה המגולגלת, מניחים אותה על אחד התבשילים, צובטים איתה קצת ממנו ומכניסים הכול לפה בביס אחד. אחר כך קורעים חתיכה חדשה ועוברים לתבשיל הבא.",
+                "אין סדר קבוע. אפשר לשלב שני תבשילים באותו ביס ולחזור למה שאהבתם. ואל תוותרו על האינג׳רה שבתחתית המגש: לפי מגזין האוכל Food Republic אוכלים גם אותה, אחרי שספגה את טעמי התבשילים.",
+              ],
+            },
+            {
+              heading: "נימוסי שולחן: יד ימין, מגש אחד וגורשה",
+              paragraphs: [
+                "במדריך Rough Guides כתוב שבאתיופיה כולם חולקים צלחת אחת ואוכלים ביד ימין בלבד. The Cultural Atlas מוסיף שלא אוכלים ולא מעבירים אוכל ביד שמאל לבדה, ושלפעמים מביאים לאורחים קערה לשטיפת ידיים עד השולחן.",
+                "גם למגש משותף יש גבולות. לפי מעריב, ראש המשפחה בוצע ראשון ומגיש את הביס הראשון לאם המשפחה, ורק אחר כך לשאר. משם כל אחד אוכל מהצד שלו במגש, ולא גולש לצד של השכן. ומה עם צלחת נפרדת? אלעזר טמנו מספר באתר אסיף שבתרבות האתיופית מנות אישיות נחשבות לא מנומסות, אבל שהמנהג השתנה עם הזמן והמקום.",
+                "ואם מישהו מושיט ביס היישר לפה שלכם, זו גורשה. פירוש המילה באמהרית הוא מלוא הפה, כך לפי Hadassah Magazine, שבו השפית בי־ג׳יי ברהני מתארת את המחווה כהכנסת אורחים: לתת לאורח את הביס הכי טוב, מקצות האצבעות. לפי The Cultural Atlas זה אות של כבוד, ומנומס לחייך ולקבל.",
+              ],
+            },
+            {
+              heading: "מה להזמין בפעם הראשונה",
+              paragraphs: [
+                "מי שרוצה לטעום מהכול יתחיל במגש. באלינג׳רה ליחיד טבעונית מגיעה עם 4 תוספות לבחירה, והזוגית הטבעונית עם 7, ממגוון קטניות וירקות מבושלים. בזוגית הבשרית בוחרים 2 סוגי בשר, ומקבלים איתם 2 אינג׳רות, 4 תוספות צמחוניות וסלט קטן. באתם שלושה? פסטיבל באלינג׳רה מתאים ל-3 סועדים.",
+                "מעדיפים מנה אחת? השירו הוא התחלה עדינה, ומגיע עם אינג׳רה ופלפל חריף טרי. את הסיגה וואט, תבשיל בקר, מזמינים חריף או לא חריף. הדורו וואט, תבשיל עוף עם ביצה, הוא מנה חריפה.",
               ],
             },
             {
               heading: "כמה דברים שכדאי לדעת",
               paragraphs: [
                 "אם זו הפעם הראשונה, כדאי להתחיל בביסים קטנים ולהכיר את רמות החריפות. חלק מהתבשילים פיקנטיים יותר מאחרים, ואפשר לשאול אותנו מה חריף ומה עדין לפני שמזמינים.",
-                "והכי חשוב: אכילה מאותו מגש היא לא רק טכניקה אלא הרעיון עצמו. זו הסיבה שהמסעדה נקראת באלינג׳רה - לאכול ביחד.",
+                "והכי חשוב: אכילה מאותו מגש היא לא רק טכניקה אלא הרעיון עצמו. זו הסיבה שהמסעדה נקראת באלינג׳רה: לאכול ביחד.",
               ],
             },
           ],
           relatedLink: { label: "לתפריט המלא", path: "/menu" },
+          sources: [
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "Rough Guides: אוכל ושתייה באתיופיה",
+              url: "https://www.roughguides.com/destinations/africa/ethiopia/eating-and-drinking",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette",
+              url: "https://theculturalatlas.org/ethiopian-culture/ethiopian-culture-etiquette",
+            },
+            {
+              label: "מעריב: מאתיופיה באהבה - הצצה טעימה למטבח האתיופי לרגל חג הסיגד (2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+            {
+              label: "אסיף - המרכז לתרבות האוכל בישראל: האינג׳רה של אלעזר טמנו",
+              url: "https://asif.org/en/recipes/injera-ethiopian-flatbread/",
+            },
+            {
+              label: "Hadassah Magazine: An Ethiopian 'Mouthful' From Beejhy Barhany (2025)",
+              url: "https://www.hadassahmagazine.org/2025/02/20/an-ethiopian-mouthful-from-beejhy-barhany/",
+            },
+          ],
         },
         {
           slug: "injera-gluten-free",
@@ -1352,28 +1408,38 @@ export const balinjeraCopy = {
           excerpt:
             "דורו וואט הוא תבשיל עוף אתיופי עם ביצה קשה, הרבה בצל ובירברי. ממה הוא עשוי, למה הוא מנה של חג ושל שבת, ובמה הוא שונה מסיגה וואט.",
           publishedAt: "2026-10-27",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-catering-events-tel-aviv",
           body: [
             {
               heading: "מה זה דורו וואט?",
               paragraphs: [
-                "דורו פירושו עוף באמהרית, והמילה וואט היא השם הכללי לתבשיל אתיופי שמתבשל לאט. דורו וואט הוא אם כן תבשיל עוף, ובגרסה המוכרת: תבשיל עוף עם ביצים קשות, ברוטב אדום, סמיך וחריף.",
-                "זו אחת המנות המוכרות ביותר של המטבח האתיופי. היא מוגשת על אינג׳רה, ואוכלים אותה בידיים: קורעים חתיכת אינג׳רה ואוספים איתה את התבשיל.",
+                "דורו וואט הוא מאכל אתיופי חגיגי: תבשיל עוף סמיך, אדום וחריף עם ביצים קשות, שמוגש על אינג׳רה. תמצאו אותו גם בתפריט שלנו. דורו פירושו עוף באמהרית, והמילה וואט היא השם הכללי לתבשיל אתיופי שמתבשל לאט. את השם כותבים בכמה דרכים: בעברית דורו וואט או דורו ווט, ובאנגלית doro wat, doro wot ולפעמים במילה אחת, dorowat.",
+                "זו אחת המנות המוכרות ביותר של המטבח האתיופי. אוכלים אותה בידיים: קורעים חתיכת אינג׳רה ואוספים איתה את התבשיל.",
               ],
             },
             {
               heading: "בצל, בירברי וביצה",
               paragraphs: [
                 "הבסיס של דורו וואט הוא כמות גדולה של בצל, שמתבשל לאט עד שהוא מצטמצם. במתכון של SBS הבצל מתבשל כשעה, עד שנפחו קטן בשני שלישים. בכתבה של NPR על ארוחת חג המולד האתיופית מתואר בישול של כארבעה קילו בצל קצוץ לכל תרנגול.",
-                "הצבע והחריפות מגיעים מבירברי, תערובת התבלינים והצ׳ילי האתיופית. ואז הביצים הקשות: לפי NPR, יש מי שרואים בהן סמל לנצח.",
+                "מגזין Saveur הצטרף למשפחה באדיס אבבה בהכנות לפסחא. אם המשפחה עמדה ליד הסיר וערבבה בצל במשך שעה וחצי, ורק אז הוסיפה את המרכיב הבא. הבן שלה, שף בעצמו, סיכם את העניין: רבים חושבים שדורו וואט הוא מנה של עוף, ובעצם הוא מנה של בצל.",
+                "הצבע והחריפות מגיעים מבירברי, תערובת התבלינים והצ׳ילי האתיופית. הביצים הקשות מצטרפות אחרונות. ב-SBS ממליצים לחרוץ אותן קודם, כדי שטעם הרוטב ייכנס פנימה.",
               ],
             },
             {
-              heading: "מנה של חג ושל שבת",
+              heading: "תרנגול, חג ושבת",
               paragraphs: [
-                "באתיופיה דורו וואט הוא מנה של אירועים. אצל הנוצרים האתיופים-אורתודוקסים הוא מנת הדגל של חג המולד, שחל ב-7 בינואר אחרי צום טבעוני של 40 יום. לפי NPR התרנגול נחתך ל-12 חלקים בדיוק, כנגד 12 השליחים, ולצדו מגישים 12 ביצים קשות.",
-                "גם אצל ביתא ישראל, יהודי אתיופיה, דורו וואט נחשב למנה חגיגית נפוצה בשבת, כפי שמתאר מגזין Moment. אסיף, המרכז לתרבות האוכל בישראל, מגדיר אותו קלאסיקה של שבת אתיופית.",
+                "אצל הנוצרים האתיופים-אורתודוקסים דורו וואט הוא מנת הדגל של חג המולד, שחל ב-7 בינואר אחרי צום טבעוני של 40 יום. בשאר ימות השנה מבשלים אותו מתרנגולת, אבל לחג, לפי NPR, לוקחים דווקא תרנגול וחותכים אותו ל-12 חלקים בדיוק, כנגד 12 השליחים.",
+                "גם בפסחא זו המנה המרכזית. לפי Saveur, מתחילים לבשל אותה כבר בערב שלפני החג, והיא נשמרת לארוחת הצהריים החגיגית. על משמעות הביצים יש יותר מפירוש אחד: ב-Saveur תריסר הביצים מייצגות את השליחים, וב-NPR מוזכר שיש מי שרואים בהן סמל לנצח.",
+                "אצל ביתא ישראל, יהודי אתיופיה, המנה החגיגית הזו שייכת לשבת. מגזין Moment מספר שבימות השבוע אכלו לעיתים קרובות תבשילים של גרגירי חומוס, ובשבת העוף בסיר היה לא פעם הסימן לחגיגה. גם אסיף, המרכז לתרבות האוכל בישראל, מגדיר אותו קלאסיקה של שבת. ולפי Hadassah Magazine, בילדותה המוקדמת של השפית בי־ג׳יי ברהני, בטיגראי שבאתיופיה, אמה הייתה מבשלת דורו וואט לקראת שבת.",
+              ],
+            },
+            {
+              heading: "איך מגישים ואוכלים דורו וואט",
+              paragraphs: [
+                "לדורו וואט שמור המקום באמצע. בארוחת הפסחא שמתוארת ב-Saveur ריפדו סלסלה רחבה ביריעות אינג׳רה, הניחו אותו בדיוק במרכז וערמו סביבו את שאר התבשילים. את התבשיל אספו באצבעות, עם אינג׳רה קרועה במקום סכו״ם. גם במעריב הוא מופיע כחלק משולחן שלם: על אותה אינג׳רה מונחים לצדו תבשילי עדשים, תפוחי אדמה וסלק.",
+                "יש גם סדר. לפי Food Republic, המסורת היא להתחיל מהרוטב ומהביצים, יחד עם האינג׳רה, ורק אחר כך לעבור לנתחי העוף.",
+                "בבאלינג׳רה הדורו וואט מוגש כתבשיל עוף עם ביצה, בצל, שום ותיבול חריף, יחד עם שתי תוספות טבעוניות. נסו אותו באותו סדר: קודם רוטב וביצה, אחר כך עוף. ואם עוד לא אכלתם אינג׳רה, כדאי להציץ לפני הביקור במדריך איך אוכלים אינג׳רה כאן בבלוג.",
               ],
             },
             {
@@ -1386,8 +1452,8 @@ export const balinjeraCopy = {
             {
               heading: "דורו וואט או סיגה וואט?",
               paragraphs: [
-                "שני התבשילים קרובים. סיגה וואט הוא המקבילה עם בשר בקר: בצל, שום ותיבול אתיופי. ההבדל המעשי בתפריט שלנו הוא החריפות: את הסיגה וואט אפשר להזמין חריף או לא חריף, והדורו וואט מוגש בתיבול חריף.",
-                "בבאלינג׳רה הדורו וואט מוגש כתבשיל עוף עם ביצה, בצל, שום ותיבול חריף, יחד עם שתי תוספות טבעוניות. אם אתם באים בקבוצה, כדאי להזמין כמה תבשילים ולחלוק אותם יחד על השולחן.",
+                "שני התבשילים קרובים, רק שבסיגה וואט הבשר הוא בקר. ההבדל המעשי בתפריט שלנו הוא החריפות: את הסיגה וואט אפשר להזמין חריף או לא חריף, והדורו וואט מוגש בתיבול חריף.",
+                "אם אתם באים בקבוצה, כדאי להזמין כמה תבשילים ולחלוק אותם יחד על השולחן.",
               ],
             },
           ],
@@ -1406,6 +1472,18 @@ export const balinjeraCopy = {
               url: "https://www.kbia.org/2015-01-01/a-40-day-vegan-fast-then-at-last-a-january-christmas-feast",
             },
             {
+              label: "Saveur: This Epic Meat Feast Is How Ethiopians Celebrate Easter (2019)",
+              url: "https://www.saveur.com/meat-feast-ethiopian-easter/",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "Hadassah Magazine: An Ethiopian 'Mouthful' From Beejhy Barhany (2025)",
+              url: "https://www.hadassahmagazine.org/2025/02/20/an-ethiopian-mouthful-from-beejhy-barhany/",
+            },
+            {
               label: "מעריב: מאתיופיה באהבה - הצצה טעימה למטבח האתיופי לרגל חג הסיגד (2020)",
               url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
             },
@@ -1421,13 +1499,13 @@ export const balinjeraCopy = {
           excerpt:
             "סיגה וואט הוא תבשיל בקר אתיופי שמתבשל לאט, טיבס הוא בשר מוקפץ במחבת. מה ההבדל, מה חריף, מה זה סיגה פירפיר ומה מזמינים בבאלינג׳רה.",
           publishedAt: "2026-12-01",
-          modifiedAt: "2026-12-01",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-coffee-buna",
           body: [
             {
               heading: "סיגה וואט: תבשיל הבקר האתיופי",
               paragraphs: [
-                "השם כבר מסגיר את המנה. לפי העיתון הקנייתי Eastleigh Voice, שמאיית את השם Sega Wat, פירוש השם באמהרית הוא פשוט תבשיל בשר, והוא מנה קבועה בבתים באתיופיה. בעוד שבדורו וואט, שעליו כתבנו פוסט נפרד, הבשר הוא עוף, בסיגה וואט הוא בקר.",
+                "סיגה פירושה בשר באמהרית, ולכן כשהמילה מופיעה בשם של מאכל אתיופי, כמו סיגה וואט, סיגה טיבס או סיגה פירפיר, מדובר במנה עם בשר. השם כבר מסגיר את המנה. לפי העיתון הקנייתי Eastleigh Voice, שמאיית את השם Sega Wat, פירוש השם באמהרית הוא פשוט תבשיל בשר, והוא מנה קבועה בבתים באתיופיה. בעוד שבדורו וואט, שעליו כתבנו פוסט נפרד, הבשר הוא עוף, בסיגה וואט הוא בקר.",
                 "וואט הוא שם המשפחה של התבשילים האלה. SBS Food, אתר האוכל של השידור הציבורי האוסטרלי, מתאר את הוואט כמנה הלאומית של אתיופיה: תבשיל חריף שמכינים מבקר, עוף, כבש או עז. מה שמגדיר כל וואט הוא הבירברי, משחה אדומה וחריפה של עשבי תיבול ותבלינים, שלפי SBS יש בה תמיד פלפל אדום חריף (קאיין) וחילבה.",
                 "בגרסה הביתית למתכון המסורתי שמביא Eastleigh Voice מתחילים מהבצל: מבשלים אותו בלי שומן עד שהוא מתרכך, מקבל מעט צבע ומשחרר את הנוזלים. אחר כך מוסיפים ניטר קיבה, חמאה מתובלת, ואחריה שום, ג׳ינג׳ר ובירברי. הבשר נכנס לסיר וסופג את התבלינים, ואז מוסיפים מים, מכסים ומבשלים על אש נמוכה 45 דקות עד שעה. ככל שהתבשיל מתבשל יותר זמן, כותב העיתון, הבשר נעשה רך וטעים יותר.",
                 "באתיופיה סיגה וואט מלווה גם את הרגעים הגדולים. לפי Eastleigh Voice מכינים אותו למפגשים משפחתיים, לחגים כמו מסקל וטימקט, לחתונות ולאירועים קהילתיים, ומגישים אותו עם אינג׳רה. מדריך Rough Guides לאתיופיה מבחין בין שני סוגים כלליים של וואט (שם הוא נכתב wot): קיי וואט, התבשיל האדום והחריף עם בירברי, ואליצ׳ה וואט, הצהוב והעדין יותר, בלי בירברי.",
@@ -2415,16 +2493,16 @@ export const balinjeraCopy = {
           slug: "ethiopian-catering-events-tel-aviv",
           title: "Ethiopian catering for events in Tel Aviv",
           excerpt:
-            "Ethiopian catering brings shared platters, fresh injera and an eating experience that involves every guest - a good fit for a range of event types in Tel Aviv.",
+            "Ethiopian catering brings shared platters, fresh injera and a meal that involves every guest: a good fit for many kinds of events in Tel Aviv.",
           publishedAt: "2026-07-19",
-          modifiedAt: "2026-07-19",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-dishes-glossary",
           body: [
             {
               heading: "What makes Ethiopian catering different",
               paragraphs: [
                 "Standard catering tends to be built around individual plates served separately to each guest. Ethiopian catering works differently: the shared platter is at the center, and every guest eats from it together using injera. It is not only a serving style, but an experience that encourages conversation and interaction around the table.",
-                "At Balinjera we bring that approach to private events in Tel Aviv: a full menu, fresh injera made from teff flour, and meat and vegan stews alongside each other. That makes it easy to fit an event that includes guests with different dietary needs.",
+                "At Balinjera we bring that approach to private events in Tel Aviv, with meat and vegan stews alongside each other. That makes it easy to fit the meal to a group where some guests eat meat and others don't. The dishes come from our menu at the restaurant, so reading it is the best place to start.",
               ],
             },
             {
@@ -2435,10 +2513,24 @@ export const balinjeraCopy = {
               ],
             },
             {
-              heading: "How it works in practice",
+              heading: "Building platters for a group",
               paragraphs: [
-                "When you order Ethiopian catering from Balinjera, we arrive with a full menu based on the dishes served at the restaurant: legume stews, seasoned vegetables, meat and vegan dishes, all served on fresh injera. The warm atmosphere that characterizes the restaurant comes along with the food.",
-                "For anyone looking to add something different to their next event, Ethiopian catering is a way to bring new flavors, a rich cultural story and a shared eating experience that reminds guests that a good meal is also a chance to connect.",
+                "The restaurant menu gives a good idea of what goes on a platter. For a vegan platter for two, you choose 7 toppings made from legumes and cooked vegetables. A meat platter for two has 2 meats of your choice, 2 injeras, 4 vegetarian sides and a small salad. The Balinjera Festival serves 3, with 7 vegan sides, 3 meat dishes, a large salad and Ethiopian tahini.",
+                "A mixed group can combine vegan and meat platters. These are restaurant dishes, not catering packages: they help you work out what you like, and we settle the event menu together.",
+              ],
+            },
+            {
+              heading: "At the restaurant or at your place",
+              paragraphs: [
+                "At the restaurant, you sit around a shared table in Kerem HaTeimanim, beside Carmel Market. It works well for birthdays, team meals, family gatherings and a first taste of Ethiopian cooking.",
+                "Would you rather host? For private events in Tel Aviv, the whole meal comes to you, from the stews and sides to the fresh injera made from teff flour. If your group is large or your date is a busy one, get in touch early.",
+              ],
+            },
+            {
+              heading: "What to tell us in the inquiry form",
+              paragraphs: [
+                "The form on the events page asks for your name, email, phone number, preferred date and number of guests. Not sure yet how many you will be? Put an estimate and say so in the message.",
+                "In the message itself, tell us what you are celebrating or what type of event it is, what time suits you, whether you want to sit at the restaurant or host at your place, whether you would like meat, vegan or both, and any food preferences among your guests. For example: “Birthday dinner, at our home, half the guests are vegan.” We will get back to you and plan it together from there.",
               ],
             },
           ],
@@ -2544,32 +2636,74 @@ export const balinjeraCopy = {
           excerpt:
             "Tear, pinch, gather: how to eat injera with your hands, which hand to use and what to expect from a shared Ethiopian platter on your first visit.",
           publishedAt: "2026-08-25",
-          modifiedAt: "2026-09-29",
+          modifiedAt: "2026-12-28",
           relatedSlug: "injera-heart-of-meal",
           body: [
             {
               heading: "What arrives at the table",
               paragraphs: [
+                "Injera is eaten by hand, usually from one injera platter for the whole table. Our menu has platters for one, two and three people, vegan and meat, and they are all eaten the same way.",
                 "In a traditional Ethiopian meal, no individual plate arrives for each guest. Instead a large shared platter comes out: the injera is spread across it, and the different stews are placed on top in separate mounds, each with its own color and flavor.",
-                "Alongside the platter there are usually additional rolled injeras. Those are the tools - you tear from them the pieces you eat with.",
+                "Alongside the platter there are usually additional injeras, rolled or folded. Those are the tools: you tear from them the pieces you eat with.",
               ],
             },
             {
-              heading: "How it actually works",
+              heading: "How to eat injera, step by step",
               paragraphs: [
-                "Tear a small piece from the rolled injera with one hand - traditionally the right. Use that piece to pinch or gather a little of one of the stews, and eat the whole thing together. No knife and fork needed, and the injera is both the utensil and part of the dish.",
-                "There is no fixed order. Move between stews, combine two at once, go back to whichever you liked. As the meal goes on, the injera underneath soaks up the sauces - and it gets eaten at the end too.",
+                "Start by washing your hands, because from here on they are the cutlery. With your right hand, tear a small piece from the rolled injera, lay it over one of the stews, pinch up a little and eat it all in one bite. Then tear a fresh piece and move on to the next stew.",
+                "There is no fixed order. You can combine two stews in the same bite and go back to whichever you liked. And don't skip the injera at the bottom of the platter: according to the food magazine Food Republic it gets eaten too, once it has absorbed the flavors of the stews.",
+              ],
+            },
+            {
+              heading: "Table manners: right hand, one platter, gursha",
+              paragraphs: [
+                "Rough Guides writes that in Ethiopia everyone shares one plate and eats with the right hand only. The Cultural Atlas adds that you never eat or pass food with the left hand alone, and that guests are sometimes brought a bowl to wash their hands at the table.",
+                "Even a shared platter has its borders. According to the Israeli daily Maariv, the head of the family breaks the injera first and gives the first bite to the mother of the family, and only then serves the others. From there, each person eats from their own side of the platter and does not stray into a neighbor's. What about a separate plate? Elazar Tamano says on the Asif website that individual portions are considered rude in Ethiopian culture, but that the custom has changed with time and place.",
+                "And if someone holds a bite right up to your mouth, that is gursha. The word means \"mouthful\" in Amharic, according to Hadassah Magazine, where chef Beejhy Barhany describes the gesture as hospitality: giving a guest the best bite you have, from your fingertips. According to The Cultural Atlas it is a sign of respect, and the polite response is to smile and accept.",
+              ],
+            },
+            {
+              heading: "What to order the first time",
+              paragraphs: [
+                "If you want to taste a bit of everything, start with a platter. The vegan Balinjera for one comes with 4 toppings of your choice and the vegan one for two with 7, from a range of legumes and cooked vegetables. With the meat Balinjera for two you choose 2 meats, and they come with 2 injeras, 4 vegetarian sides and a small salad. Three of you? The Balinjera Festival serves 3.",
+                "Prefer a single dish? Shiro is a gentle place to start, and it comes with injera and fresh hot pepper. Siga wat, a beef stew, can be ordered spicy or mild. Doro wat, a chicken stew with egg, is a spicy dish.",
               ],
             },
             {
               heading: "A few things worth knowing",
               paragraphs: [
                 "If it is your first time, start with small bites and get a feel for the heat levels. Some stews are more piquant than others, and you can ask us what is spicy and what is mild before ordering.",
-                "Most importantly: eating from the same platter is not just a technique, it is the whole idea. That is why the restaurant is called Balinjera - to eat together.",
+                "Most importantly: eating from the same platter is not just a technique, it is the whole idea. That is why the restaurant is called Balinjera: to eat together.",
               ],
             },
           ],
           relatedLink: { label: "See the full menu", path: "/menu" },
+          sources: [
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "Rough Guides: Food and drink in Ethiopia",
+              url: "https://www.roughguides.com/destinations/africa/ethiopia/eating-and-drinking",
+            },
+            {
+              label: "The Cultural Atlas: Ethiopian Culture - Etiquette",
+              url: "https://theculturalatlas.org/ethiopian-culture/ethiopian-culture-etiquette",
+            },
+            {
+              label: "Maariv: From Ethiopia with love, a taste of Ethiopian cooking for Sigd (Hebrew, 2020)",
+              url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
+            },
+            {
+              label: "ASIF - Culinary Institute of Israel: Elazar Tamano's injera",
+              url: "https://asif.org/en/recipes/injera-ethiopian-flatbread/",
+            },
+            {
+              label: "Hadassah Magazine: An Ethiopian 'Mouthful' From Beejhy Barhany (2025)",
+              url: "https://www.hadassahmagazine.org/2025/02/20/an-ethiopian-mouthful-from-beejhy-barhany/",
+            },
+          ],
         },
         {
           slug: "injera-gluten-free",
@@ -2855,32 +2989,42 @@ export const balinjeraCopy = {
         },
         {
           slug: "doro-wat-ethiopian-chicken-stew",
-          title: "What is doro wat? Ethiopia's festive chicken stew",
+          title: "Doro wat: Ethiopia's festive chicken stew",
           excerpt:
-            "Doro wat, Ethiopia's chicken stew with hard-boiled egg, onion and berbere: what's in it, why it is a feast and Shabbat dish, and how it differs from siga wat.",
+            "Doro wat, Ethiopia's chicken stew with hard-boiled egg, onion and berbere: what's in it, why it is a feast and Shabbat dish, and how it is eaten.",
           publishedAt: "2026-10-27",
-          modifiedAt: "2026-10-27",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-catering-events-tel-aviv",
           body: [
             {
               heading: "What is doro wat?",
               paragraphs: [
-                "Doro means chicken in Amharic, and wat is the general name for a slow-cooked Ethiopian stew. So doro wat is a chicken stew, and in its best-known form a chicken stew with hard-boiled eggs in a thick, red, spicy sauce.",
-                "It is one of the best-known dishes of Ethiopian cooking. It is served on injera and eaten by hand: you tear off a piece of injera and use it to scoop up the stew.",
+                "Doro wat is a festive Ethiopian dish: a thick, red, spicy chicken stew with hard-boiled eggs, served on injera. You will find it on our menu too. Doro means chicken in Amharic, and wat is the general name for a slow-cooked Ethiopian stew. The name is spelled in several ways, doro wat, doro wot and sometimes dorowat in one word, and they all mean the same stew.",
+                "It is one of the best-known dishes of Ethiopian cooking. It is eaten by hand: you tear off a piece of injera and use it to scoop up the stew.",
               ],
             },
             {
               heading: "Onion, berbere and egg",
               paragraphs: [
                 "The base of doro wat is onion, and plenty of it, cooked slowly until it reduces. In SBS's recipe the onion cooks for about an hour, until it has reduced by two-thirds. An NPR story on the Ethiopian Christmas meal describes simmering 9 pounds of chopped onion for every rooster.",
-                "The color and heat come from berbere, the Ethiopian chili-spice blend. Then come the hard-boiled eggs: in the tradition NPR reports, some say they symbolize eternity.",
+                "Saveur magazine joined a family in Addis Ababa as they got ready for Easter. The mother stood over the pot and stirred onions for an hour and a half, and only then added the next ingredient. Her son, a chef himself, summed it up: many people take doro wat for a chicken dish, when it is really an onion dish.",
+                "The color and heat come from berbere, the Ethiopian chili-spice blend. The hard-boiled eggs go in last. SBS suggests scoring them first, so the flavor of the sauce gets inside.",
               ],
             },
             {
-              heading: "A dish for feasts and for Shabbat",
+              heading: "The rooster, the feast and Shabbat",
               paragraphs: [
-                "In Ethiopia, doro wat is a dish for occasions. For Ethiopian Orthodox Christians it is the centerpiece of Christmas, on January 7, after a 40-day vegan fast. According to NPR, the rooster is carved into exactly 12 pieces, for the 12 disciples, and served with 12 hard-boiled eggs.",
-                "Among Beta Israel, the Jews of Ethiopia, doro wat was also a common sign of celebration on Shabbat, as Moment magazine describes. ASIF, the Culinary Institute of Israel, calls it an Ethiopian Shabbat classic.",
+                "For Ethiopian Orthodox Christians, doro wat is the centerpiece of Christmas, on January 7, after a 40-day vegan fast. The rest of the year it is made with a hen, but for the holiday, according to NPR, it has to be a rooster, carved into exactly 12 pieces for the 12 disciples.",
+                "It is the main dish at Easter too. According to Saveur, the cooking starts the evening before, and the stew is saved for the holiday lunch. The eggs have more than one reading: in Saveur the dozen eggs represent the apostles, while NPR mentions that some see them as a symbol of eternity.",
+                "Among Beta Israel, the Jews of Ethiopia, this festive dish belongs to Shabbat. Moment magazine writes that weekday meals were often chickpea stews, and that on Shabbat, chicken in the pot often marked the celebration. ASIF, the Culinary Institute of Israel, also calls it a Shabbat classic. And according to Hadassah Magazine, when chef Beejhy Barhany was a small child in Tigray, Ethiopia, her mother used to cook doro wat to prepare for Shabbat.",
+              ],
+            },
+            {
+              heading: "How doro wat is served and eaten",
+              paragraphs: [
+                "Doro wat gets the place in the middle. At the Easter meal Saveur describes, a wide basket was lined with sheets of injera, the doro wat was set at the very center and the other stews were heaped around it. The family picked up the stew with their fingers, using torn injera instead of cutlery. In the Israeli daily Maariv, too, it appears as part of a whole table: lentil, potato and beet stews sit beside it on the same injera.",
+                "There is an order to it as well. According to Food Republic, the tradition is to start with the sauce and the eggs, together with injera, and only then move on to the pieces of chicken.",
+                "At Balinjera, doro wat is served as a chicken stew with egg, onion, garlic and spicy seasoning, with two vegan sides. Try it in the same order: sauce and egg first, chicken after. And if you have never eaten injera, have a look at our how-to-eat-injera guide, here on the blog, before you visit.",
               ],
             },
             {
@@ -2893,8 +3037,8 @@ export const balinjeraCopy = {
             {
               heading: "Doro wat or siga wat?",
               paragraphs: [
-                "The two stews are close relatives. Siga wat is the beef version: onion, garlic and Ethiopian spices. The practical difference on our menu is the heat: siga wat can be ordered spicy or mild, while doro wat comes spicy.",
-                "At Balinjera, doro wat is served as a chicken stew with egg, onion, garlic and spicy seasoning, with two vegan sides. If you come as a group, order a few stews and share them at the table.",
+                "The two stews are close relatives, except that in siga wat the meat is beef. The practical difference on our menu is the heat: siga wat can be ordered spicy or mild, while doro wat comes spicy.",
+                "If you come as a group, order a few stews and share them at the table.",
               ],
             },
           ],
@@ -2913,6 +3057,18 @@ export const balinjeraCopy = {
               url: "https://www.kbia.org/2015-01-01/a-40-day-vegan-fast-then-at-last-a-january-christmas-feast",
             },
             {
+              label: "Saveur: This Epic Meat Feast Is How Ethiopians Celebrate Easter (2019)",
+              url: "https://www.saveur.com/meat-feast-ethiopian-easter/",
+            },
+            {
+              label: "Food Republic: 14 Essential Ethiopian Dishes And Drinks (2024)",
+              url: "https://www.foodrepublic.com/1291144/ethiopian-food-primer-10-essential-dishes-and-drinks/",
+            },
+            {
+              label: "Hadassah Magazine: An Ethiopian 'Mouthful' From Beejhy Barhany (2025)",
+              url: "https://www.hadassahmagazine.org/2025/02/20/an-ethiopian-mouthful-from-beejhy-barhany/",
+            },
+            {
               label: "Maariv: From Ethiopia with love, a taste of Ethiopian cooking for Sigd (Hebrew, 2020)",
               url: "https://www.maariv.co.il/food/food-recipes/Article-801520",
             },
@@ -2928,13 +3084,13 @@ export const balinjeraCopy = {
           excerpt:
             "Siga wat is a slow-cooked Ethiopian beef stew; tibs is meat stir-fried in a pan. The difference, which is spicy, what siga firfir is, and what to order.",
           publishedAt: "2026-12-01",
-          modifiedAt: "2026-12-01",
+          modifiedAt: "2026-12-28",
           relatedSlug: "ethiopian-coffee-buna",
           body: [
             {
               heading: "Siga wat, the Ethiopian beef stew",
               paragraphs: [
-                "The name gives the dish away. According to the Kenyan newspaper Eastleigh Voice, which spells it Sega Wat, it simply means meat stew in Amharic, and it is a staple in Ethiopian homes. Where doro wat, which has its own post on this blog, is made with chicken, siga wat is made with beef.",
+                "Siga is the Amharic word for meat, so an Ethiopian dish with siga in its name, such as siga wat, siga tibs or siga firfir, is a dish with meat. The name gives the dish away. According to the Kenyan newspaper Eastleigh Voice, which spells it Sega Wat, it simply means meat stew in Amharic, and it is a staple in Ethiopian homes. Where doro wat, which has its own post on this blog, is made with chicken, siga wat is made with beef.",
                 "Wat is the family name for these stews. SBS Food, the food site of Australia's public broadcaster, describes wat as Ethiopia's national dish: a spicy stew made with beef, chicken, lamb or goat. What defines every wat is berbere, a hot red paste of herbs and spices that, according to SBS, always contains hot red (cayenne) pepper and fenugreek.",
                 "In the home version of the traditional recipe Eastleigh Voice gives, it all starts with the onion: cooked dry until it softens, colors slightly and releases its moisture. Then comes niter kibbeh, a spiced butter, followed by garlic, ginger and berbere. The meat goes into the pot and soaks up the spices, then water is added, the pot is covered and the stew simmers over low heat for 45 minutes to an hour. The longer it cooks, the paper writes, the more tender and flavorful the meat becomes.",
                 "In Ethiopia, siga wat also marks the big moments. According to Eastleigh Voice it is cooked for family gatherings, for holidays such as Meskel and Timkat, for weddings and other communal events, and it is served with injera. Rough Guides' guide to Ethiopia distinguishes two broad kinds of wat, which it spells wot: key wot, the hot red stew made with berbere, and alicha wot, the yellow, milder one, with no berbere.",
