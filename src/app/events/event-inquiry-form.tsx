@@ -4,11 +4,16 @@ import { CheckCircle2, Send } from "lucide-react";
 import { useId, useState, type FormEvent } from "react";
 
 import { trackEvent } from "../balinjera-analytics";
-import { balinjeraCopy, type BalinjeraLang } from "../balinjera-content";
+// Types only: a value import would ship the whole bilingual content file to the browser.
+import type { balinjeraCopy, BalinjeraLang } from "../balinjera-content";
 import styles from "../balinjera-events.module.css";
 
-export function EventInquiryForm({ lang }: { lang: BalinjeraLang }) {
-  const copy = balinjeraCopy[lang].eventsPage.form;
+type EventInquiryFormProps = {
+  lang: BalinjeraLang;
+  copy: (typeof balinjeraCopy)[BalinjeraLang]["eventsPage"]["form"];
+};
+
+export function EventInquiryForm({ lang, copy }: EventInquiryFormProps) {
   const rawId = useId();
   const formId = rawId.replace(/:/g, "");
   const [status, setStatus] = useState<
