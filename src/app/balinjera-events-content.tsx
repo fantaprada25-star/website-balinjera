@@ -114,7 +114,7 @@ export function EventsPageContent({ lang }: { lang: BalinjeraLang }) {
           </div>
         </div>
         <div className={styles["eventInquiryLayout"]}>
-          <EventInquiryForm lang={lang} />
+          <EventInquiryForm lang={lang} copy={page.form} />
           <aside
             className={styles["eventSeoPanel"]}
             data-balinjera-animate="fade-up"
