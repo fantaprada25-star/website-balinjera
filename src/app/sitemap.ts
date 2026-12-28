@@ -10,7 +10,7 @@ const STATIC_ROUTE_LAST_MODIFIED: Record<string, string> = {
   '/about': '2026-12-15',
   '/menu': '2026-09-29',
   '/events': '2026-09-29',
-  '/blog': '2026-12-15',
+  '/blog': '2026-12-28',
   '/accessibility': '2026-06-17',
 }
 
